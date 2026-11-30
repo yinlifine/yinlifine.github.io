@@ -1,16 +1,24 @@
 {
-  "generatedAt": "2026-11-29T20:30:10Z",
+  "generatedAt": "2026-11-30T08:20:03Z",
   "summary": {
     "ok": 30,
     "failed": 3
   },
   "changes": [
     {
+      "schoolId": "cnu",
+      "schoolName": "首都师范大学",
+      "url": "https://grad.cnu.edu.cn/",
+      "title": "研究生院",
+      "detectedAt": "2026-11-30T08:20:03Z",
+      "status": "unverified"
+    },
+    {
       "schoolId": "scnu",
       "schoolName": "华南师范大学",
       "url": "https://yz.scnu.edu.cn/a/20261103/692.html",
       "title": "2027年博士招生专业目录 - 博士简章 - 华南师范大学研究生招生信息网",
-      "detectedAt": "2026-11-29T07:25:51Z",
+      "detectedAt": "2026-11-30T08:20:03Z",
       "status": "unverified"
     },
     {
@@ -18,7 +26,7 @@
       "schoolName": "华南师范大学",
       "url": "https://yz.scnu.edu.cn/a/20261116/694.html",
       "title": "2027年申请考核制博士招生实施细则 - 博士简章 - 华南师范大学研究生招生信息网",
-      "detectedAt": "2026-11-29T07:25:51Z",
+      "detectedAt": "2026-11-30T08:20:03Z",
       "status": "unverified"
     },
     {
@@ -43,14 +51,6 @@
       "url": "https://yzb.nju.edu.cn/47865/list.htm",
       "title": "博士最新通知",
       "detectedAt": "2026-11-27T08:30:29Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "cnu",
-      "schoolName": "首都师范大学",
-      "url": "https://grad.cnu.edu.cn/",
-      "title": "研究生院",
-      "detectedAt": "2026-11-26T21:30:25Z",
       "status": "unverified"
     },
     {
