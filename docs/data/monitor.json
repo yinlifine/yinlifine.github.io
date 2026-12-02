@@ -1,10 +1,18 @@
 {
-  "generatedAt": "2026-12-01T02:01:10Z",
+  "generatedAt": "2026-12-02T02:26:15Z",
   "summary": {
     "ok": 30,
     "failed": 3
   },
   "changes": [
+    {
+      "schoolId": "scnu",
+      "schoolName": "华南师范大学",
+      "url": "https://yz.scnu.edu.cn/zhaoshengjianzhang/quanrizhiboshijianzhang/boshijianzhang/index.html",
+      "title": "博士简章 - 华南师范大学研究生招生信息网",
+      "detectedAt": "2026-12-02T02:26:15Z",
+      "status": "unverified"
+    },
     {
       "schoolId": "cnu",
       "schoolName": "首都师范大学",
@@ -26,14 +34,6 @@
       "schoolName": "华南师范大学",
       "url": "https://yz.scnu.edu.cn/a/20261116/694.html",
       "title": "2027年申请考核制博士招生实施细则 - 博士简章 - 华南师范大学研究生招生信息网",
-      "detectedAt": "2026-12-01T02:01:10Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "scnu",
-      "schoolName": "华南师范大学",
-      "url": "https://yz.scnu.edu.cn/zhaoshengjianzhang/quanrizhiboshijianzhang/boshijianzhang/index.html",
-      "title": "博士简章 - 华南师范大学研究生招生信息网",
       "detectedAt": "2026-12-01T02:01:10Z",
       "status": "unverified"
     },
@@ -351,7 +351,7 @@
       "schoolId": "zju",
       "url": "https://www.grs.zju.edu.cn/",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='www.grs.zju.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.grs.zju.edu.cn', port=443): Failed to establish a new connection: [Errno"
+      "error": "HTTPSConnectionPool(host='www.grs.zju.edu.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c"
     },
     {
       "schoolId": "hust",
