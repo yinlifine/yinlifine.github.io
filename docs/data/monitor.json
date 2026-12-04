@@ -1,10 +1,18 @@
 {
-  "generatedAt": "2026-12-03T07:17:19Z",
+  "generatedAt": "2026-12-04T07:55:19Z",
   "summary": {
     "ok": 30,
     "failed": 3
   },
   "changes": [
+    {
+      "schoolId": "scnu",
+      "schoolName": "华南师范大学",
+      "url": "https://yz.scnu.edu.cn/zhaoshengjianzhang/quanrizhiboshijianzhang/boshijianzhang/index.html",
+      "title": "博士简章 - 华南师范大学研究生招生信息网",
+      "detectedAt": "2026-12-04T07:55:19Z",
+      "status": "unverified"
+    },
     {
       "schoolId": "scnu",
       "schoolName": "华南师范大学",
@@ -18,14 +26,6 @@
       "schoolName": "华南师范大学",
       "url": "https://yz.scnu.edu.cn/a/20261116/694.html",
       "title": "2027年申请考核制博士招生实施细则 - 博士简章 - 华南师范大学研究生招生信息网",
-      "detectedAt": "2026-12-03T07:17:19Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "scnu",
-      "schoolName": "华南师范大学",
-      "url": "https://yz.scnu.edu.cn/zhaoshengjianzhang/quanrizhiboshijianzhang/boshijianzhang/index.html",
-      "title": "博士简章 - 华南师范大学研究生招生信息网",
       "detectedAt": "2026-12-03T07:17:19Z",
       "status": "unverified"
     },
