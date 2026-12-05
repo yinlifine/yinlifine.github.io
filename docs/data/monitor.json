@@ -1,10 +1,18 @@
 {
-  "generatedAt": "2026-12-05T13:04:11Z",
+  "generatedAt": "2026-12-05T13:05:48Z",
   "summary": {
-    "ok": 84,
-    "failed": 30
+    "ok": 87,
+    "failed": 27
   },
   "changes": [
+    {
+      "schoolId": "scu",
+      "schoolName": "四川大学",
+      "url": "https://yz.scu.edu.cn",
+      "title": "首页_四川大学研究生招生信息网",
+      "detectedAt": "2026-12-05T13:05:48Z",
+      "status": "unverified"
+    },
     {
       "schoolId": "seu",
       "schoolName": "东南大学",
@@ -1024,8 +1032,8 @@
     {
       "schoolId": "bit",
       "url": "https://grd.bit.edu.cn/zsgz/bsyjs/gzzd/index.htm",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='grd.bit.edu.cn', port=443): Max retries exceeded with url: /zsgz/bsyjs/gzzd/index.htm (Caused by NewConnectionError(\"HTTPSConnection(host='grd.bit.edu.cn', port=443): Failed to establish a new c"
+      "ok": true,
+      "title": "招生简章-北京理工大学研究生院"
     },
     {
       "schoolId": "bit",
@@ -1169,7 +1177,7 @@
       "schoolId": "bfsu",
       "url": "https://ie.bfsu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x70e954b876e0>, 'Connection to ie.bfsu.edu.cn ti"
+      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x7e5e4c7e43b0>, 'Connection to ie.bfsu.edu.cn ti"
     },
     {
       "schoolId": "tju",
@@ -1265,7 +1273,7 @@
       "schoolId": "jlnu",
       "url": "https://web.jlnu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x70e954a6d970>, 'Connection to web.jlnu.edu.cn"
+      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x7e5e3cf9c980>, 'Connection to web.jlnu.edu.cn"
     },
     {
       "schoolId": "hrbnu",
@@ -1355,7 +1363,7 @@
       "schoolId": "nbu",
       "url": "https://graduate.nbu.edu.cn",
       "ok": false,
-      "error": "401 Client Error: Unauthorized for url: https://graduate.nbu.edu.cn/"
+      "error": "403 Client Error: Forbidden for url: https://graduate.nbu.edu.cn/"
     },
     {
       "schoolId": "zjut",
@@ -1378,8 +1386,8 @@
     {
       "schoolId": "fjnu",
       "url": "https://yjsy.fjnu.edu.cn",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='yjsy.fjnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='yjsy.fjnu.edu.cn', port=443): Failed to establish a new connection: [Errno 101"
+      "ok": true,
+      "title": "福建师范大学研究生院"
     },
     {
       "schoolId": "jxnu",
@@ -1439,7 +1447,7 @@
       "schoolId": "hubu",
       "url": "https://gs.hubu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='gs.hubu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='gs.hubu.edu.cn', port=443) at 0x70e954d2fb00>, 'Connection to gs.hubu.edu.cn ti"
+      "error": "HTTPSConnectionPool(host='gs.hubu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='gs.hubu.edu.cn', port=443) at 0x7e5e3cc4abd0>, 'Connection to gs.hubu.edu.cn ti"
     },
     {
       "schoolId": "scuec",
@@ -1576,8 +1584,8 @@
     {
       "schoolId": "shzu",
       "url": "https://yjsh.shzu.edu.cn",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='yjsh.shzu.edu.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
+      "ok": true,
+      "title": "石河子大学研究生院"
     },
     {
       "schoolId": "nxu",
