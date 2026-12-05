@@ -91,7 +91,7 @@ def main():
     old_pages=old.get('pages',{})
     pages=[{'school':s,'url':url} for s in schools for url in list(dict.fromkeys(s.get('monitorUrls',[]))) if permitted(url)]
     print('Checking',len(pages),'official URLs for',len(schools),'universities')
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         results=list(pool.map(check,pages))
     changes=old.get('recentChanges',[])
     discovered=old.get('recentDiscovered',[])
@@ -107,7 +107,7 @@ def main():
         if previous and previous.get('hash') != result['hash']:
             changes.insert(0,{'schoolId':result['schoolId'],'schoolName':result['schoolName'],
                               'url':url,'title':result['title'],'detectedAt':NOW,'status':'unverified'})
-        seen=set(previous.get('links',[])) if previous else set(result['links'])
+        seen=set(previous.get('links',[])) if previous else set()
         for link,label in result['links'].items():
             if link not in seen:
                 discovered.insert(0,{'schoolId':result['schoolId'],'schoolName':result['schoolName'],
@@ -123,7 +123,7 @@ def main():
             key=(row.get('schoolId'),row.get(field))
             if key in seen:continue
             seen.add(key);picked.append(row)
-            if len(picked)>=50:break
+            if len(picked)>=500:break
         return picked
     changes=dedup_recent(changes,'url')
     discovered=dedup_recent(discovered,'url')
