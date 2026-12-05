@@ -27,7 +27,7 @@ concurrency:
 jobs:
   monitor-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 35
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
