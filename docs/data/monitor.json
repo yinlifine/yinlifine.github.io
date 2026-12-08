@@ -1,16 +1,24 @@
 {
-  "generatedAt": "2026-12-07T08:07:39Z",
+  "generatedAt": "2026-12-08T01:58:50Z",
   "summary": {
-    "ok": 82,
-    "failed": 32
+    "ok": 87,
+    "failed": 27
   },
   "changes": [
     {
-      "schoolId": "snnu",
-      "schoolName": "陕西师范大学",
-      "url": "https://yz.snnu.edu.cn",
-      "title": "陕西师范大学研究生招生信息网",
-      "detectedAt": "2026-12-07T08:07:39Z",
+      "schoolId": "ynnu",
+      "schoolName": "云南师范大学",
+      "url": "https://grs.ynnu.edu.cn",
+      "title": "云南师范大学研究生处（研究生院）",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "gznu",
+      "schoolName": "贵州师范大学",
+      "url": "https://yjsc.gznu.edu.cn",
+      "title": "贵州师范大学研究生院",
+      "detectedAt": "2026-12-08T01:58:50Z",
       "status": "unverified"
     },
     {
@@ -18,6 +26,110 @@
       "schoolName": "四川大学",
       "url": "https://yz.scu.edu.cn",
       "title": "首页_四川大学研究生招生信息网",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "scuec",
+      "schoolName": "中南民族大学",
+      "url": "https://www.scuec.edu.cn",
+      "title": "中南民族大学",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "htu",
+      "schoolName": "河南师范大学",
+      "url": "https://www.htu.edu.cn",
+      "title": "河南师范大学主页",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "henu",
+      "schoolName": "河南大学",
+      "url": "https://grs.henu.edu.cn",
+      "title": "河南大学-研究生院",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "qfnu",
+      "schoolName": "曲阜师范大学",
+      "url": "https://yjs.qfnu.edu.cn",
+      "title": "曲阜师范大学研究生处",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "zjnu",
+      "schoolName": "浙江师范大学",
+      "url": "https://jky.zjnu.edu.cn",
+      "title": "浙江师范大学教育学院",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "suda",
+      "schoolName": "苏州大学",
+      "url": "https://yjs.suda.edu.cn",
+      "title": "研究生院",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "nenu",
+      "schoolName": "东北师范大学",
+      "url": "https://edu.nenu.edu.cn",
+      "title": "东北师范大学教育学部",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "hebtu",
+      "schoolName": "河北师范大学",
+      "url": "https://yjsy.hebtu.edu.cn",
+      "title": "研究生院（学位办公室）",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "bfsu",
+      "schoolName": "北京外国语大学",
+      "url": "https://graduate.bfsu.edu.cn",
+      "title": "研究生院",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "buaa",
+      "schoolName": "北京航空航天大学",
+      "url": "https://yzb.buaa.edu.cn",
+      "title": "研究生招生信息网-北京航空航天大学研究生招生网",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "scnu",
+      "schoolName": "华南师范大学",
+      "url": "https://yz.scnu.edu.cn/a/20261103/692.html",
+      "title": "2027年博士招生专业目录 - 博士简章 - 华南师范大学研究生招生信息网",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "scnu",
+      "schoolName": "华南师范大学",
+      "url": "https://yz.scnu.edu.cn/a/20261116/694.html",
+      "title": "2027年申请考核制博士招生实施细则 - 博士简章 - 华南师范大学研究生招生信息网",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "snnu",
+      "schoolName": "陕西师范大学",
+      "url": "https://yz.snnu.edu.cn",
+      "title": "陕西师范大学研究生招生信息网",
       "detectedAt": "2026-12-07T08:07:39Z",
       "status": "unverified"
     },
@@ -54,50 +166,10 @@
       "status": "unverified"
     },
     {
-      "schoolId": "scuec",
-      "schoolName": "中南民族大学",
-      "url": "https://www.scuec.edu.cn",
-      "title": "中南民族大学",
-      "detectedAt": "2026-12-07T08:07:39Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "htu",
-      "schoolName": "河南师范大学",
-      "url": "https://www.htu.edu.cn",
-      "title": "河南师范大学主页",
-      "detectedAt": "2026-12-07T08:07:39Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "qfnu",
-      "schoolName": "曲阜师范大学",
-      "url": "https://yjs.qfnu.edu.cn",
-      "title": "曲阜师范大学研究生处",
-      "detectedAt": "2026-12-07T08:07:39Z",
-      "status": "unverified"
-    },
-    {
       "schoolId": "wzu",
       "schoolName": "温州大学",
       "url": "https://yjsb.wzu.edu.cn",
       "title": "温州大学研究生院（研究生工作部）",
-      "detectedAt": "2026-12-07T08:07:39Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "zjnu",
-      "schoolName": "浙江师范大学",
-      "url": "https://jky.zjnu.edu.cn",
-      "title": "浙江师范大学教育学院",
-      "detectedAt": "2026-12-07T08:07:39Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "nenu",
-      "schoolName": "东北师范大学",
-      "url": "https://edu.nenu.edu.cn",
-      "title": "东北师范大学教育学部",
       "detectedAt": "2026-12-07T08:07:39Z",
       "status": "unverified"
     },
@@ -107,38 +179,6 @@
       "url": "https://master.lnnu.edu.cn",
       "title": "辽宁师范大学研究生院",
       "detectedAt": "2026-12-07T08:07:39Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "scnu",
-      "schoolName": "华南师范大学",
-      "url": "https://yz.scnu.edu.cn/a/20261103/692.html",
-      "title": "2027年博士招生专业目录 - 博士简章 - 华南师范大学研究生招生信息网",
-      "detectedAt": "2026-12-07T08:07:39Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "scnu",
-      "schoolName": "华南师范大学",
-      "url": "https://yz.scnu.edu.cn/a/20261116/694.html",
-      "title": "2027年申请考核制博士招生实施细则 - 博士简章 - 华南师范大学研究生招生信息网",
-      "detectedAt": "2026-12-07T08:07:39Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "hebtu",
-      "schoolName": "河北师范大学",
-      "url": "https://yjsy.hebtu.edu.cn",
-      "title": "研究生院（学位办公室）",
-      "detectedAt": "2026-12-06T20:29:44Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "buaa",
-      "schoolName": "北京航空航天大学",
-      "url": "https://yzb.buaa.edu.cn",
-      "title": "研究生招生信息网-北京航空航天大学研究生招生网",
-      "detectedAt": "2026-12-06T20:29:44Z",
       "status": "unverified"
     },
     {
@@ -207,6 +247,14 @@
     }
   ],
   "discovered": [
+    {
+      "schoolId": "zjnu",
+      "schoolName": "浙江师范大学",
+      "url": "https://yzw.zjnu.edu.cn/2026/1207/c4968a595568/page.htm",
+      "title": "2027年各学院博士研究生招生实施细则汇总（持续更新中）",
+      "detectedAt": "2026-12-08T01:58:50Z",
+      "status": "unverified"
+    },
     {
       "schoolId": "zjnu",
       "schoolName": "浙江师范大学",
@@ -1204,14 +1252,14 @@
     {
       "schoolId": "seu",
       "url": "https://yzb.seu.edu.cn/6677/list.htm",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='yzb.seu.edu.cn', port=443): Read timed out. (read timeout=18)"
+      "ok": true,
+      "title": "博士招生"
     },
     {
       "schoolId": "seu",
       "url": "https://yzb.seu.edu.cn/2026/1103/c6677a588544/page.htm",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='yzb.seu.edu.cn', port=443): Read timed out. (read timeout=18)"
+      "ok": true,
+      "title": "东南大学2027年全日制博士研究生报名须知"
     },
     {
       "schoolId": "zju",
@@ -1223,7 +1271,7 @@
       "schoolId": "zju",
       "url": "https://www.grs.zju.edu.cn/",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='www.grs.zju.edu.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, c"
+      "error": "HTTPSConnectionPool(host='www.grs.zju.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.grs.zju.edu.cn', port=443): Failed to establish a new connection: [Errno"
     },
     {
       "schoolId": "hust",
@@ -1294,8 +1342,8 @@
     {
       "schoolId": "ruc",
       "url": "https://pgs.ruc.edu.cn",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='pgs.ruc.edu.cn', port=443): Read timed out. (read timeout=18)"
+      "ok": true,
+      "title": "人大研招网"
     },
     {
       "schoolId": "ruc",
@@ -1313,7 +1361,7 @@
       "schoolId": "bfsu",
       "url": "https://ie.bfsu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x7fe2dc6b0650>, 'Connection to ie.bfsu.edu.cn ti"
+      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x74d618ff7f50>, 'Connection to ie.bfsu.edu.cn ti"
     },
     {
       "schoolId": "tju",
@@ -1409,7 +1457,7 @@
       "schoolId": "jlnu",
       "url": "https://web.jlnu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x7fe2dc475bb0>, 'Connection to web.jlnu.edu.cn"
+      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x74d618e259d0>, 'Connection to web.jlnu.edu.cn"
     },
     {
       "schoolId": "hrbnu",
@@ -1499,7 +1547,7 @@
       "schoolId": "nbu",
       "url": "https://graduate.nbu.edu.cn",
       "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://graduate.nbu.edu.cn/"
+      "error": "401 Client Error: Unauthorized for url: https://graduate.nbu.edu.cn/"
     },
     {
       "schoolId": "zjut",
@@ -1583,7 +1631,7 @@
       "schoolId": "hubu",
       "url": "https://gs.hubu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='gs.hubu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='gs.hubu.edu.cn', port=443) at 0x7fe2dc0b7a10>, 'Connection to gs.hubu.edu.cn ti"
+      "error": "HTTPSConnectionPool(host='gs.hubu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='gs.hubu.edu.cn', port=443) at 0x74d618cc3b30>, 'Connection to gs.hubu.edu.cn ti"
     },
     {
       "schoolId": "scuec",
@@ -1636,8 +1684,8 @@
     {
       "schoolId": "hainnu",
       "url": "https://yjsc.hainnu.edu.cn",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='yjsc.hainnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expi"
+      "ok": true,
+      "title": "研究生学院"
     },
     {
       "schoolId": "swu",
@@ -1720,8 +1768,8 @@
     {
       "schoolId": "shzu",
       "url": "https://yjsh.shzu.edu.cn",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='yjsh.shzu.edu.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
+      "ok": true,
+      "title": "石河子大学研究生院"
     },
     {
       "schoolId": "nxu",
