@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-10T02:59:47Z",
+  "generatedAt": "2026-12-10T22:40:55Z",
   "summary": {
-    "ok": 86,
-    "failed": 28
+    "ok": 82,
+    "failed": 32
   },
   "changes": [
     {
-      "schoolId": "snnu",
-      "schoolName": "陕西师范大学",
-      "url": "https://yz.snnu.edu.cn",
-      "title": "陕西师范大学研究生招生信息网",
-      "detectedAt": "2026-12-10T02:59:47Z",
+      "schoolId": "gznu",
+      "schoolName": "贵州师范大学",
+      "url": "https://yjsc.gznu.edu.cn",
+      "title": "贵州师范大学研究生院",
+      "detectedAt": "2026-12-10T22:40:55Z",
       "status": "unverified"
     },
     {
@@ -18,6 +18,94 @@
       "schoolName": "四川大学",
       "url": "https://yz.scu.edu.cn",
       "title": "首页_四川大学研究生招生信息网",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "hainnu",
+      "schoolName": "海南师范大学",
+      "url": "https://yjsc.hainnu.edu.cn",
+      "title": "研究生学院",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "sysu",
+      "schoolName": "中山大学",
+      "url": "https://graduate.sysu.edu.cn",
+      "title": "中山大学研究生院",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "hunnu",
+      "schoolName": "湖南师范大学",
+      "url": "https://yjsy.hunnu.edu.cn",
+      "title": "研究生院",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "scuec",
+      "schoolName": "中南民族大学",
+      "url": "https://www.scuec.edu.cn",
+      "title": "中南民族大学",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "whu",
+      "schoolName": "武汉大学",
+      "url": "https://gs.whu.edu.cn",
+      "title": "武汉大学研究生院",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "htu",
+      "schoolName": "河南师范大学",
+      "url": "https://www.htu.edu.cn",
+      "title": "河南师范大学主页",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "buaa",
+      "schoolName": "北京航空航天大学",
+      "url": "https://hss.buaa.edu.cn",
+      "title": "北京航空航天大学 人文社会科学学院(公共管理学院)",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "buaa",
+      "schoolName": "北京航空航天大学",
+      "url": "https://yzb.buaa.edu.cn",
+      "title": "研究生招生信息网-北京航空航天大学研究生招生网",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "nju",
+      "schoolName": "南京大学",
+      "url": "https://yzb.nju.edu.cn/",
+      "title": "研究生招生网",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "bnu",
+      "schoolName": "北京师范大学",
+      "url": "https://yz.bnu.edu.cn/list/doctor",
+      "title": "北京师范大学研究生招生网",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "snnu",
+      "schoolName": "陕西师范大学",
+      "url": "https://yz.snnu.edu.cn",
+      "title": "陕西师范大学研究生招生信息网",
       "detectedAt": "2026-12-10T02:59:47Z",
       "status": "unverified"
     },
@@ -34,30 +122,6 @@
       "schoolName": "湖南大学",
       "url": "https://gra.hnu.edu.cn",
       "title": "湖南大学研究生院",
-      "detectedAt": "2026-12-10T02:59:47Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "scuec",
-      "schoolName": "中南民族大学",
-      "url": "https://www.scuec.edu.cn",
-      "title": "中南民族大学",
-      "detectedAt": "2026-12-10T02:59:47Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "whu",
-      "schoolName": "武汉大学",
-      "url": "https://gs.whu.edu.cn",
-      "title": "武汉大学研究生院",
-      "detectedAt": "2026-12-10T02:59:47Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "htu",
-      "schoolName": "河南师范大学",
-      "url": "https://www.htu.edu.cn",
-      "title": "河南师范大学主页",
       "detectedAt": "2026-12-10T02:59:47Z",
       "status": "unverified"
     },
@@ -110,22 +174,6 @@
       "status": "unverified"
     },
     {
-      "schoolId": "buaa",
-      "schoolName": "北京航空航天大学",
-      "url": "https://hss.buaa.edu.cn",
-      "title": "北京航空航天大学 人文社会科学学院(公共管理学院)",
-      "detectedAt": "2026-12-10T02:59:47Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "buaa",
-      "schoolName": "北京航空航天大学",
-      "url": "https://yzb.buaa.edu.cn",
-      "title": "研究生招生信息网-北京航空航天大学研究生招生网",
-      "detectedAt": "2026-12-10T02:59:47Z",
-      "status": "unverified"
-    },
-    {
       "schoolId": "szu",
       "schoolName": "深圳大学",
       "url": "https://fe.szu.edu.cn/xbzx/tzgg.htm",
@@ -138,14 +186,6 @@
       "schoolName": "深圳大学",
       "url": "https://fe.szu.edu.cn/zsxx/bsyjszs.htm",
       "title": "博士研究生招生-深圳大学-教育学部",
-      "detectedAt": "2026-12-10T02:59:47Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "bnu",
-      "schoolName": "北京师范大学",
-      "url": "https://yz.bnu.edu.cn/list/doctor",
-      "title": "北京师范大学研究生招生网",
       "detectedAt": "2026-12-10T02:59:47Z",
       "status": "unverified"
     },
@@ -170,14 +210,6 @@
       "schoolName": "云南师范大学",
       "url": "https://grs.ynnu.edu.cn",
       "title": "云南师范大学研究生处（研究生院）",
-      "detectedAt": "2026-12-09T11:20:02Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "gznu",
-      "schoolName": "贵州师范大学",
-      "url": "https://yjsc.gznu.edu.cn",
-      "title": "贵州师范大学研究生院",
       "detectedAt": "2026-12-09T11:20:02Z",
       "status": "unverified"
     },
@@ -334,27 +366,11 @@
       "status": "unverified"
     },
     {
-      "schoolId": "hunnu",
-      "schoolName": "湖南师范大学",
-      "url": "https://yjsy.hunnu.edu.cn",
-      "title": "研究生院",
-      "detectedAt": "2026-12-07T08:07:39Z",
-      "status": "unverified"
-    },
-    {
       "schoolId": "sxnu",
       "schoolName": "山西师范大学",
       "url": "https://grc.sxnu.edu.cn",
       "title": "研究生院（研究生工作部）",
       "detectedAt": "2026-12-06T07:30:06Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "nju",
-      "schoolName": "南京大学",
-      "url": "https://yzb.nju.edu.cn/",
-      "title": "研究生招生网",
-      "detectedAt": "2026-11-27T08:30:29Z",
       "status": "unverified"
     },
     {
@@ -375,6 +391,38 @@
     }
   ],
   "discovered": [
+    {
+      "schoolId": "scu",
+      "schoolName": "四川大学",
+      "url": "https://yz.scu.edu.cn/zsxx/Details/d14e3b23-6cd4-4086-91cf-95ed483283c4",
+      "title": "四川大学2027年国家重大水电工程专项博士研究生招生简章",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "scu",
+      "schoolName": "四川大学",
+      "url": "https://yz.scu.edu.cn/zsxx/Details/05325d1e-c172-42b0-b047-de2f63172686",
+      "title": "四川大学2027年四川大学-军事科学院联培专项博士研究生招生简章",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "scu",
+      "schoolName": "四川大学",
+      "url": "https://yz.scu.edu.cn/zsxx/Details/51398b7f-5b5c-4cd5-9dae-a14ed3b75d7f",
+      "title": "四川大学2027年学科交叉融合专项博士研究生招生简章",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "whu",
+      "schoolName": "武汉大学",
+      "url": "https://wdyz.whu.edu.cn/info/1008/8193.htm",
+      "title": "武汉大学2027年博士研究生招生外语水平考试公告 2026-12-10",
+      "detectedAt": "2026-12-10T22:40:55Z",
+      "status": "unverified"
+    },
     {
       "schoolId": "buaa",
       "schoolName": "北京航空航天大学",
@@ -1300,20 +1348,20 @@
     {
       "schoolId": "sjtu",
       "url": "https://yzb.sjtu.edu.cn/zsjz/bsszs",
-      "ok": true,
-      "title": "博士生招生 - 上海交通大学研究生招生网"
+      "ok": false,
+      "error": "500 Server Error: Internal Server Error for url: https://yzb.sjtu.edu.cn/zsjz/bsszs"
     },
     {
       "schoolId": "sjtu",
       "url": "https://yzb.sjtu.edu.cn/xxgs/zsbf",
-      "ok": true,
-      "title": "招生办法 - 上海交通大学研究生招生网"
+      "ok": false,
+      "error": "500 Server Error: Internal Server Error for url: https://yzb.sjtu.edu.cn/xxgs/zsbf"
     },
     {
       "schoolId": "sjtu",
       "url": "https://yzb.sjtu.edu.cn/post/3826",
-      "ok": true,
-      "title": "上海交通大学2027年博士研究生招生简章 （校本部） - 上海交通大学研究生招生网"
+      "ok": false,
+      "error": "500 Server Error: Internal Server Error for url: https://yzb.sjtu.edu.cn/post/3826"
     },
     {
       "schoolId": "ccnu",
@@ -1553,7 +1601,7 @@
       "schoolId": "bfsu",
       "url": "https://ie.bfsu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x777e448df8f0>, 'Connection to ie.bfsu.edu.cn ti"
+      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x77a360845ac0>, 'Connection to ie.bfsu.edu.cn ti"
     },
     {
       "schoolId": "tju",
@@ -1649,7 +1697,7 @@
       "schoolId": "jlnu",
       "url": "https://web.jlnu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x777e443dba10>, 'Connection to web.jlnu.edu.cn"
+      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x77a3609e22a0>, 'Connection to web.jlnu.edu.cn"
     },
     {
       "schoolId": "hrbnu",
@@ -1739,7 +1787,7 @@
       "schoolId": "nbu",
       "url": "https://graduate.nbu.edu.cn",
       "ok": false,
-      "error": "401 Client Error: Unauthorized for url: https://graduate.nbu.edu.cn/"
+      "error": "403 Client Error: Forbidden for url: https://graduate.nbu.edu.cn/"
     },
     {
       "schoolId": "zjut",
@@ -1900,8 +1948,8 @@
     {
       "schoolId": "sicnu",
       "url": "https://yjsc.sicnu.edu.cn",
-      "ok": true,
-      "title": "四川师范大学研究生院"
+      "ok": false,
+      "error": "483 Client Error:  for url: https://yjsc.sicnu.edu.cn/"
     },
     {
       "schoolId": "swjtu",
