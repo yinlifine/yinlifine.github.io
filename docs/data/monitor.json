@@ -1,10 +1,50 @@
 {
-  "generatedAt": "2026-12-13T04:25:10Z",
+  "generatedAt": "2026-12-13T21:32:56Z",
   "summary": {
-    "ok": 85,
-    "failed": 29
+    "ok": 81,
+    "failed": 33
   },
   "changes": [
+    {
+      "schoolId": "scu",
+      "schoolName": "四川大学",
+      "url": "https://yz.scu.edu.cn",
+      "title": "首页_四川大学研究生招生信息网",
+      "detectedAt": "2026-12-13T21:32:56Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "swu",
+      "schoolName": "西南大学",
+      "url": "https://jyxb.swu.edu.cn",
+      "title": "西南大学教育学部",
+      "detectedAt": "2026-12-13T21:32:56Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "hnu",
+      "schoolName": "湖南大学",
+      "url": "https://gra.hnu.edu.cn",
+      "title": "湖南大学研究生院",
+      "detectedAt": "2026-12-13T21:32:56Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "scuec",
+      "schoolName": "中南民族大学",
+      "url": "https://www.scuec.edu.cn",
+      "title": "中南民族大学",
+      "detectedAt": "2026-12-13T21:32:56Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "htu",
+      "schoolName": "河南师范大学",
+      "url": "https://www.htu.edu.cn",
+      "title": "河南师范大学主页",
+      "detectedAt": "2026-12-13T21:32:56Z",
+      "status": "unverified"
+    },
     {
       "schoolId": "shzu",
       "schoolName": "石河子大学",
@@ -18,30 +58,6 @@
       "schoolName": "西安交通大学",
       "url": "https://yz.xjtu.edu.cn",
       "title": "西安交通大学研究生招生信息网",
-      "detectedAt": "2026-12-13T04:25:10Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "scu",
-      "schoolName": "四川大学",
-      "url": "https://yz.scu.edu.cn",
-      "title": "首页_四川大学研究生招生信息网",
-      "detectedAt": "2026-12-13T04:25:10Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "scuec",
-      "schoolName": "中南民族大学",
-      "url": "https://www.scuec.edu.cn",
-      "title": "中南民族大学",
-      "detectedAt": "2026-12-13T04:25:10Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "htu",
-      "schoolName": "河南师范大学",
-      "url": "https://www.htu.edu.cn",
-      "title": "河南师范大学主页",
       "detectedAt": "2026-12-13T04:25:10Z",
       "status": "unverified"
     },
@@ -66,14 +82,6 @@
       "schoolName": "宁夏大学",
       "url": "https://graduate.nxu.edu.cn",
       "title": "宁夏大学研究生院",
-      "detectedAt": "2026-12-12T09:33:25Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "hnu",
-      "schoolName": "湖南大学",
-      "url": "https://gra.hnu.edu.cn",
-      "title": "湖南大学研究生院",
       "detectedAt": "2026-12-12T09:33:25Z",
       "status": "unverified"
     },
@@ -374,14 +382,6 @@
       "status": "unverified"
     },
     {
-      "schoolId": "swu",
-      "schoolName": "西南大学",
-      "url": "https://jyxb.swu.edu.cn",
-      "title": "西南大学教育学部",
-      "detectedAt": "2026-12-09T11:20:02Z",
-      "status": "unverified"
-    },
-    {
       "schoolId": "hznu",
       "schoolName": "杭州师范大学",
       "url": "https://yjs.hznu.edu.cn",
@@ -463,6 +463,14 @@
     }
   ],
   "discovered": [
+    {
+      "schoolId": "hnu",
+      "schoolName": "湖南大学",
+      "url": "https://gra.hnu.edu.cn/info/1075/10687.htm",
+      "title": "2027年博士生招生网报公告",
+      "detectedAt": "2026-12-13T21:32:56Z",
+      "status": "unverified"
+    },
     {
       "schoolId": "hnu",
       "schoolName": "湖南大学",
@@ -1778,14 +1786,14 @@
     {
       "schoolId": "buaa",
       "url": "https://yzb.buaa.edu.cn",
-      "ok": true,
-      "title": "研究生招生信息网-北京航空航天大学研究生招生网"
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='yzb.buaa.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='yzb.buaa.edu.cn', port=443): Failed to establish a new connection: [Errno 101] "
     },
     {
       "schoolId": "buaa",
       "url": "https://hss.buaa.edu.cn",
-      "ok": true,
-      "title": "北京航空航天大学 人文社会科学学院(公共管理学院)"
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='hss.buaa.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hss.buaa.edu.cn', port=443): Failed to establish a new connection: [Errno 101] "
     },
     {
       "schoolId": "ruc",
@@ -1809,7 +1817,7 @@
       "schoolId": "bfsu",
       "url": "https://ie.bfsu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x7633807f59a0>, 'Connection to ie.bfsu.edu.cn ti"
+      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x7a7080a391c0>, 'Connection to ie.bfsu.edu.cn ti"
     },
     {
       "schoolId": "tju",
@@ -1905,7 +1913,7 @@
       "schoolId": "jlnu",
       "url": "https://web.jlnu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x763380ca9dc0>, 'Connection to web.jlnu.edu.cn"
+      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x7a70884e5100>, 'Connection to web.jlnu.edu.cn"
     },
     {
       "schoolId": "hrbnu",
@@ -1995,7 +2003,7 @@
       "schoolId": "nbu",
       "url": "https://graduate.nbu.edu.cn",
       "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://graduate.nbu.edu.cn/"
+      "error": "401 Client Error: Unauthorized for url: https://graduate.nbu.edu.cn/"
     },
     {
       "schoolId": "zjut",
@@ -2103,7 +2111,7 @@
       "schoolId": "gzhu",
       "url": "https://yjsy.gzhu.edu.cn",
       "ok": false,
-      "error": "504 Server Error: Gateway Time-out for url: https://yjsy.gzhu.edu.cn/"
+      "error": "HTTPSConnectionPool(host='yjsy.gzhu.edu.cn', port=443): Read timed out. (read timeout=18)"
     },
     {
       "schoolId": "sysu",
@@ -2156,14 +2164,14 @@
     {
       "schoolId": "sicnu",
       "url": "https://yjsc.sicnu.edu.cn",
-      "ok": true,
-      "title": "四川师范大学研究生院"
+      "ok": false,
+      "error": "483 Client Error:  for url: https://yjsc.sicnu.edu.cn/"
     },
     {
       "schoolId": "swjtu",
       "url": "https://yz.swjtu.edu.cn",
-      "ok": true,
-      "title": "西南交通大学研究生招生网-首页"
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='yz.swjtu.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='yz.swjtu.edu.cn', port=443): Failed to establish a new connection: [Errno 101] "
     },
     {
       "schoolId": "scu",
@@ -2174,8 +2182,8 @@
     {
       "schoolId": "gznu",
       "url": "https://yjsc.gznu.edu.cn",
-      "ok": true,
-      "title": "贵州师范大学研究生院"
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='yjsc.gznu.edu.cn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='yjsc.gznu.edu.cn', port=443): Failed to resolve 'yjsc.gznu.edu.cn' ([Errno -3"
     },
     {
       "schoolId": "ynnu",
@@ -2234,8 +2242,8 @@
     {
       "schoolId": "utibet",
       "url": "https://yjszs.utibet.edu.cn",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='yjszs.utibet.edu.cn', port=443): Read timed out. (read timeout=18)"
+      "ok": true,
+      "title": "研究生招生网站"
     }
   ]
 }
