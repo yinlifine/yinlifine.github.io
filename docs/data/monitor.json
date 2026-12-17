@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T13:01:43Z",
+  "generatedAt": "2026-12-17T22:04:07Z",
   "summary": {
-    "ok": 86,
-    "failed": 28
+    "ok": 83,
+    "failed": 31
   },
   "changes": [
     {
@@ -10,7 +10,7 @@
       "schoolName": "四川大学",
       "url": "https://yz.scu.edu.cn",
       "title": "首页_四川大学研究生招生信息网",
-      "detectedAt": "2026-12-17T13:01:43Z",
+      "detectedAt": "2026-12-17T22:04:07Z",
       "status": "unverified"
     },
     {
@@ -18,7 +18,7 @@
       "schoolName": "中南民族大学",
       "url": "https://www.scuec.edu.cn",
       "title": "中南民族大学",
-      "detectedAt": "2026-12-17T13:01:43Z",
+      "detectedAt": "2026-12-17T22:04:07Z",
       "status": "unverified"
     },
     {
@@ -1874,14 +1874,14 @@
     {
       "schoolId": "buaa",
       "url": "https://yzb.buaa.edu.cn",
-      "ok": true,
-      "title": "研究生招生信息网-北京航空航天大学研究生招生网"
+      "ok": false,
+      "error": "提取到的文本过少，可能是登录页或动态渲染页面"
     },
     {
       "schoolId": "buaa",
       "url": "https://hss.buaa.edu.cn",
-      "ok": true,
-      "title": "北京航空航天大学 人文社会科学学院(公共管理学院)"
+      "ok": false,
+      "error": "提取到的文本过少，可能是登录页或动态渲染页面"
     },
     {
       "schoolId": "ruc",
@@ -1905,7 +1905,7 @@
       "schoolId": "bfsu",
       "url": "https://ie.bfsu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x7c0520484110>, 'Connection to ie.bfsu.edu.cn ti"
+      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x7fbab63d9850>, 'Connection to ie.bfsu.edu.cn ti"
     },
     {
       "schoolId": "tju",
@@ -2001,7 +2001,7 @@
       "schoolId": "jlnu",
       "url": "https://web.jlnu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x7c0520aee480>, 'Connection to web.jlnu.edu.cn"
+      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x7fbab4119a60>, 'Connection to web.jlnu.edu.cn"
     },
     {
       "schoolId": "hrbnu",
@@ -2252,8 +2252,8 @@
     {
       "schoolId": "sicnu",
       "url": "https://yjsc.sicnu.edu.cn",
-      "ok": true,
-      "title": "四川师范大学研究生院"
+      "ok": false,
+      "error": "483 Client Error:  for url: https://yjsc.sicnu.edu.cn/"
     },
     {
       "schoolId": "swjtu",
