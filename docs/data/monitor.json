@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T21:58:16Z",
+  "generatedAt": "2026-12-19T05:10:16Z",
   "summary": {
-    "ok": 82,
-    "failed": 32
+    "ok": 83,
+    "failed": 31
   },
   "changes": [
     {
@@ -10,7 +10,23 @@
       "schoolName": "四川大学",
       "url": "https://yz.scu.edu.cn",
       "title": "首页_四川大学研究生招生信息网",
-      "detectedAt": "2026-12-18T21:58:16Z",
+      "detectedAt": "2026-12-19T05:10:16Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "scuec",
+      "schoolName": "中南民族大学",
+      "url": "https://www.scuec.edu.cn",
+      "title": "中南民族大学",
+      "detectedAt": "2026-12-19T05:10:16Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "gnnu",
+      "schoolName": "赣南师范大学",
+      "url": "https://yjs.gnnu.edu.cn",
+      "title": "赣南师范大学研究生院",
+      "detectedAt": "2026-12-19T05:10:16Z",
       "status": "unverified"
     },
     {
@@ -26,14 +42,6 @@
       "schoolName": "贵州师范大学",
       "url": "https://yjsc.gznu.edu.cn",
       "title": "贵州师范大学研究生院",
-      "detectedAt": "2026-12-18T12:43:50Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "scuec",
-      "schoolName": "中南民族大学",
-      "url": "https://www.scuec.edu.cn",
-      "title": "中南民族大学",
       "detectedAt": "2026-12-18T12:43:50Z",
       "status": "unverified"
     },
@@ -170,14 +178,6 @@
       "schoolName": "曲阜师范大学",
       "url": "https://yjs.qfnu.edu.cn",
       "title": "曲阜师范大学研究生处",
-      "detectedAt": "2026-12-17T13:01:43Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "gnnu",
-      "schoolName": "赣南师范大学",
-      "url": "https://yjs.gnnu.edu.cn",
-      "title": "赣南师范大学研究生院",
       "detectedAt": "2026-12-17T13:01:43Z",
       "status": "unverified"
     },
@@ -1883,13 +1883,13 @@
       "schoolId": "buaa",
       "url": "https://yzb.buaa.edu.cn",
       "ok": false,
-      "error": "提取到的文本过少，可能是登录页或动态渲染页面"
+      "error": "HTTPSConnectionPool(host='yzb.buaa.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='yzb.buaa.edu.cn', port=443): Failed to establish a new connection: [Errno 101] "
     },
     {
       "schoolId": "buaa",
       "url": "https://hss.buaa.edu.cn",
       "ok": false,
-      "error": "提取到的文本过少，可能是登录页或动态渲染页面"
+      "error": "HTTPSConnectionPool(host='hss.buaa.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hss.buaa.edu.cn', port=443): Failed to establish a new connection: [Errno 101] "
     },
     {
       "schoolId": "ruc",
@@ -1913,7 +1913,7 @@
       "schoolId": "bfsu",
       "url": "https://ie.bfsu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x7fa378bfd5e0>, 'Connection to ie.bfsu.edu.cn ti"
+      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x7f46e8edff80>, 'Connection to ie.bfsu.edu.cn ti"
     },
     {
       "schoolId": "tju",
@@ -1960,8 +1960,8 @@
     {
       "schoolId": "sxu",
       "url": "https://yjszsw.sxu.edu.cn",
-      "ok": true,
-      "title": "山西大学研究生招生网"
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='yjszsw.sxu.edu.cn', port=443): Read timed out. (read timeout=18)"
     },
     {
       "schoolId": "sxnu",
@@ -2009,7 +2009,7 @@
       "schoolId": "jlnu",
       "url": "https://web.jlnu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x7fa378532540>, 'Connection to web.jlnu.edu.cn"
+      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x7f46e89d8a10>, 'Connection to web.jlnu.edu.cn"
     },
     {
       "schoolId": "hrbnu",
@@ -2099,7 +2099,7 @@
       "schoolId": "nbu",
       "url": "https://graduate.nbu.edu.cn",
       "ok": false,
-      "error": "401 Client Error: Unauthorized for url: https://graduate.nbu.edu.cn/"
+      "error": "403 Client Error: Forbidden for url: https://graduate.nbu.edu.cn/"
     },
     {
       "schoolId": "zjut",
@@ -2111,7 +2111,7 @@
       "schoolId": "ahnu",
       "url": "https://yz.ahnu.edu.cn",
       "ok": false,
-      "error": "提取到的文本过少，可能是登录页或动态渲染页面"
+      "error": "HTTPSConnectionPool(host='yz.ahnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='yz.ahnu.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Ne"
     },
     {
       "schoolId": "chnu",
@@ -2260,14 +2260,14 @@
     {
       "schoolId": "sicnu",
       "url": "https://yjsc.sicnu.edu.cn",
-      "ok": false,
-      "error": "483 Client Error:  for url: https://yjsc.sicnu.edu.cn/"
+      "ok": true,
+      "title": "四川师范大学研究生院"
     },
     {
       "schoolId": "swjtu",
       "url": "https://yz.swjtu.edu.cn",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='yz.swjtu.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='yz.swjtu.edu.cn', port=443): Failed to establish a new connection: [Errno 101] "
+      "ok": true,
+      "title": "西南交通大学研究生招生网-首页"
     },
     {
       "schoolId": "scu",
