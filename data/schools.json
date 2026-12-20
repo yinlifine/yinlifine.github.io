@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "2027 全国教育学博士招生追踪",
-  "verifiedAt": "2026-11-22",
+  "verifiedAt": "2026-12-20（本次部分院校；各校日期见详情）",
   "timezone": "Asia/Shanghai",
   "methodology": "已核实信息仅根据当前可访问的学校官方页面整理；无确切信息不猜测；导师名单与专业名额不可等同于个人导师名额；自动官网监测发现变化不等于信息已人工核实。 新增院校为候选监测池，未完成全国授权点及2027目录穷尽核验。",
   "schools": [
@@ -235,7 +235,8 @@
       "monitorUrls": [
         "https://edu.ccnu.edu.cn/xwdt/tzgg.htm",
         "https://gs.ccnu.edu.cn/zsgz/bsyjs.htm",
-        "https://gs.ccnu.edu.cn/info/1029/7263.htm"
+        "https://gs.ccnu.edu.cn/info/1029/7263.htm",
+        "https://edu.ccnu.edu.cn/info/1020/94241.htm"
       ],
       "materials": {
         "status": "partial",
@@ -415,7 +416,8 @@
       "monitorUrls": [
         "https://yz.scnu.edu.cn/zhaoshengjianzhang/quanrizhiboshijianzhang/boshijianzhang/index.html",
         "https://yz.scnu.edu.cn/a/20261116/694.html",
-        "https://yz.scnu.edu.cn/a/20261103/692.html"
+        "https://yz.scnu.edu.cn/a/20261103/692.html",
+        "https://yanzhao.scnu.edu.cn/DoctorKh/SsxzOpen.aspx?nd=2027"
       ],
       "materials": {
         "status": "partial",
@@ -602,7 +604,9 @@
       "monitorUrls": [
         "https://ihe.xmu.edu.cn/rcpy/zsgz.htm",
         "https://ihe.xmu.edu.cn/info/1311/43992.htm",
-        "https://ihe.xmu.edu.cn/info/1311/44052.htm"
+        "https://ihe.xmu.edu.cn/info/1311/44052.htm",
+        "https://zs.xmu.edu.cn/info/1062/37252.htm",
+        "https://zs.xmu.edu.cn/bss.htm"
       ],
       "materials": {
         "status": "verified",
@@ -901,7 +905,9 @@
       ],
       "monitorUrls": [
         "https://yz.bnu.edu.cn/list/doctor",
-        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-004.html"
+        "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-004.html",
+        "https://yz.bnu.edu.cn/detail/33cc295a-d8d6-4dd0-8a6a-03534732b4d5",
+        "https://yz.bnu.edu.cn/content/zyml/2027/bszy.html"
       ],
       "materials": {
         "status": "verified",
@@ -2127,7 +2133,8 @@
       ],
       "monitorUrls": [
         "https://www.ced.zju.edu.cn/",
-        "https://www.grs.zju.edu.cn/"
+        "https://www.grs.zju.edu.cn/",
+        "https://ai.zju.edu.cn/2026/1020/c90497a3216866/page.htm"
       ],
       "materials": {
         "status": "pending",
@@ -2287,7 +2294,9 @@
       ],
       "monitorUrls": [
         "https://jky.hust.edu.cn/zspx.htm",
-        "https://gszs.hust.edu.cn/"
+        "https://gszs.hust.edu.cn/",
+        "https://gszs.hust.edu.cn/info/1106/4142.htm",
+        "https://yanzhao.hust.edu.cn/Doctor/Zsml_View.aspx"
       ],
       "materials": {
         "status": "pending",
@@ -2595,7 +2604,8 @@
       ],
       "monitorUrls": [
         "https://fe.szu.edu.cn/zsxx/bsyjszs.htm",
-        "https://fe.szu.edu.cn/xbzx/tzgg.htm"
+        "https://fe.szu.edu.cn/xbzx/tzgg.htm",
+        "https://fe.szu.edu.cn/info/1013/4466.htm"
       ],
       "materials": {
         "status": "pending",
@@ -2713,23 +2723,36 @@
       "name": "北京大学",
       "city": "北京",
       "province": "北京",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育学院",
       "cycle": "2027",
       "portal": "https://www.pku.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
+      "track": "学术博士 · 普通申请—考核（具体资格见细则）",
+      "status": "closed",
+      "scope": "全日制申请—考核招生说明已公布；电子材料接收已结束且已发复试通知，不将学校12月25日截止误报为该院可报名。",
+      "verifiedAt": "2026-12-20",
       "charter": [],
       "catalogue": [],
-      "rules": [],
+      "rules": [
+        {
+          "title": "全日制及非全日制Ed.D.招生说明（分别下载）",
+          "url": "https://www.gse.pku.edu.cn/zsxx/bsyjszs/9979486e66154dd4a6d6bdc1fd574d44.htm"
+        },
+        {
+          "title": "复试通知",
+          "url": "https://www.gse.pku.edu.cn/zsxx/bsyjszs/6379e9f9528446a1a53ad656385f1d11.htm"
+        },
+        {
+          "title": "电子材料接收结束",
+          "url": "https://www.gse.pku.edu.cn/zsxx/bsyjszs/4a6c58ded5d246ffbb95fad7c7ca3954.htm"
+        }
+      ],
       "advisor": [],
       "quota": "待核实",
       "registration": {
         "open": null,
         "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "全日制申请—考核招生说明已公布；电子材料接收已结束且已发复试通知，不将学校12月25日截止误报为该院可报名。"
       },
       "platform": [],
       "mail": {
@@ -2742,16 +2765,20 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。",
+        "2026-12-20核实：全日制申请—考核招生说明已公布；电子材料接收已结束且已发复试通知，不将学校12月25日截止误报为该院可报名。"
       ],
       "monitorUrls": [
         "https://grs.pku.edu.cn",
-        "https://gse.pku.edu.cn"
+        "https://gse.pku.edu.cn",
+        "https://www.gse.pku.edu.cn/zsxx/bsyjszs/9979486e66154dd4a6d6bdc1fd574d44.htm",
+        "https://www.gse.pku.edu.cn/zsxx/bsyjszs/6379e9f9528446a1a53ad656385f1d11.htm",
+        "https://www.gse.pku.edu.cn/zsxx/bsyjszs/4a6c58ded5d246ffbb95fad7c7ca3954.htm"
       ],
       "priority": false,
-      "coverage": "candidate",
+      "coverage": "confirmed",
       "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "eligibility": "普通申请—考核；须符合院系资格",
       "officialDownloads": {
         "items": [
           {
@@ -2759,6 +2786,12 @@
             "url": "https://www.pku.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://www.gse.pku.edu.cn/zsxx/bsyjszs/9979486e66154dd4a6d6bdc1fd574d44.htm",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -2854,23 +2887,29 @@
       "name": "清华大学",
       "city": "北京",
       "province": "北京",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育学院",
       "cycle": "2027",
       "portal": "https://www.tsinghua.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
+      "track": "学术博士 · 普通申请—考核（具体资格见细则）",
+      "status": "open",
+      "scope": "普通招考第一申请期7月1日至7月28日；专业博士另行公告，不混为学博。",
+      "verifiedAt": "2026-12-20",
       "charter": [],
       "catalogue": [],
-      "rules": [],
+      "rules": [
+        {
+          "title": "2027官方公告（2026-06-30）",
+          "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/e4762250-1e39-4969-97ce-1ae0dbf4d42d",
+          "kind": "官方资料"
+        }
+      ],
       "advisor": [],
       "quota": "待核实",
       "registration": {
-        "open": null,
-        "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "open": "2026-07-01T10:00:00+08:00",
+        "close": "2026-07-28T15:00:00+08:00",
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "普通招考第一申请期7月1日至7月28日；专业博士另行公告，不混为学博。"
       },
       "platform": [],
       "mail": {
@@ -2883,16 +2922,18 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。",
+        "2026-12-20核实：普通招考第一申请期7月1日至7月28日；专业博士另行公告，不混为学博。"
       ],
       "monitorUrls": [
         "https://yz.tsinghua.edu.cn",
-        "https://ioe.tsinghua.edu.cn"
+        "https://ioe.tsinghua.edu.cn",
+        "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/e4762250-1e39-4969-97ce-1ae0dbf4d42d"
       ],
       "priority": false,
-      "coverage": "candidate",
-      "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "coverage": "confirmed",
+      "researchRequirement": "科研成果用于材料评价，细则普通招考材料部分未明确设定发表篇数。",
+      "eligibility": "普通招考应届硕士需在学证明；符合学校章程。",
       "officialDownloads": {
         "items": [
           {
@@ -2900,6 +2941,12 @@
             "url": "https://www.tsinghua.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/e4762250-1e39-4969-97ce-1ae0dbf4d42d",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -3418,23 +3465,29 @@
       "name": "天津大学",
       "city": "天津",
       "province": "天津",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育学院",
       "cycle": "2027",
       "portal": "https://www.tju.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
+      "track": "学术博士 · 普通申请—考核（具体资格见细则）",
+      "status": "open",
+      "scope": "2027学术博士普通申请—审核；秋季12月31日12:00截止，春季2027年3月1日至4月9日12:00；须满足科研成果条件。",
+      "verifiedAt": "2026-12-20",
       "charter": [],
       "catalogue": [],
-      "rules": [],
+      "rules": [
+        {
+          "title": "2027官方公告（2026-11-27）",
+          "url": "https://soe.tju.edu.cn/info/1561/7871.htm",
+          "kind": "官方资料"
+        }
+      ],
       "advisor": [],
-      "quota": "待核实",
+      "quota": "高等教育学、职业技术教育学、研究生教育学、学习科学、工程教育学；名额待核实。",
       "registration": {
-        "open": null,
-        "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "open": "2026-10-12",
+        "close": "2026-12-31T12:00:00+08:00",
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "2027学术博士普通申请—审核；秋季12月31日12:00截止，春季2027年3月1日至4月9日12:00；须满足科研成果条件。"
       },
       "platform": [],
       "mail": {
@@ -3443,20 +3496,22 @@
         "note": ""
       },
       "exam": "待核实",
-      "contact": "待核实",
+      "contact": "材料初审并经报考导师同意后系统确认。",
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。",
+        "2026-12-20核实：2027学术博士普通申请—审核；秋季12月31日12:00截止，春季2027年3月1日至4月9日12:00；须满足科研成果条件。"
       ],
       "monitorUrls": [
         "https://yzb.tju.edu.cn",
-        "https://soe.tju.edu.cn"
+        "https://soe.tju.edu.cn",
+        "https://soe.tju.edu.cn/info/1561/7871.htm"
       ],
       "priority": false,
-      "coverage": "candidate",
-      "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "coverage": "confirmed",
+      "researchRequirement": "非定向须近五年满足四项之一：北大核心1篇、SCI/SSCI四区1篇（本人一作或导师一作本人二作）、省部级以上奖励前三、省部级以上领导批示决策建议前三。定向条件更严。",
+      "eligibility": "普通申请—考核；须符合院系资格",
       "officialDownloads": {
         "items": [
           {
@@ -3464,6 +3519,12 @@
             "url": "https://www.tju.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://soe.tju.edu.cn/info/1561/7871.htm",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -3552,7 +3613,15 @@
             ]
           }
         ]
-      }
+      },
+      "futureBatches": [
+        {
+          "type": "学术博士普通招考",
+          "open": "2027-03-01",
+          "close": "2027-04-09T12:00:00+08:00",
+          "source": "https://soe.tju.edu.cn/info/1561/7871.htm"
+        }
+      ]
     },
     {
       "id": "tjnu",
@@ -3869,14 +3938,13 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。",
-        "已查到教育学博士授权依据；不代表2027招生。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。"
       ],
       "monitorUrls": [
         "https://yjsy.hbu.edu.cn"
       ],
       "priority": false,
-      "coverage": "authorized",
+      "coverage": "candidate",
       "researchRequirement": "待核实",
       "eligibility": "待核实",
       "officialDownloads": {
@@ -3890,7 +3958,6 @@
         ],
         "notice": "待核实2027年资料下载入口"
       },
-      "authorizationSource": "https://www.hbu.edu.cn/sj/yjxkbsxwsqd.htm",
       "materials": {
         "status": "pending",
         "verifiedAt": null,
@@ -3982,25 +4049,48 @@
       "name": "河北师范大学",
       "city": "河北",
       "province": "河北",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育学院",
       "cycle": "2027",
       "portal": "https://www.hebtu.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
-      "charter": [],
+      "track": "教育博士 Ed.D.（定向）；学术学位待核实",
+      "status": "school-only",
+      "scope": "教育学院已发布2027教育博士（045171、045173）专博实施办法，要求报名时已获硕士学位及至少5年全职教育相关工作经历；不能作为应届硕士学博渠道。学博待核实。",
+      "verifiedAt": "2026-12-20",
+      "charter": [
+        {
+          "title": "2027章程",
+          "url": "https://yjsy.hebtu.edu.cn/a/2026/12/11/26A26427F28C40CE9D9B93798E094DCF.html"
+        }
+      ],
       "catalogue": [],
-      "rules": [],
+      "rules": [
+        {
+          "title": "2027各院系细则（含教育学院）",
+          "url": "https://yjsy.hebtu.edu.cn/a/2026/12/11/361AEF63C90E4E0B9DA6946193EBF282.html"
+        },
+        {
+          "title": "2027网上报名通知",
+          "url": "https://yjsy.hebtu.edu.cn/a/2026/12/14/58B03C8DA0484A4CB54F650DA04E4265.html"
+        },
+        {
+          "title": "2027教育学院教育博士实施办法（专业学位）",
+          "url": "https://jyxy.hebtu.edu.cn/a/2026/12/11/42A88A4121114DEB9E98E69F7C1182BE.html"
+        }
+      ],
       "advisor": [],
       "quota": "待核实",
       "registration": {
-        "open": null,
-        "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "open": "2026-12-15",
+        "close": "2027-01-05",
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "学校普通申请—考核网报、缴费与系统材料12月15日至1月5日；学院细则已列教育学院，具体教育学名额、科研要求须核对。"
       },
-      "platform": [],
+      "platform": [
+        {
+          "title": "研招网博士报名",
+          "url": "https://yz.chsi.com.cn/bsbm"
+        }
+      ],
       "mail": {
         "date": null,
         "precision": "待核实",
@@ -4011,15 +4101,20 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。",
+        "教育学院已发布2027教育博士（045171、045173）专博实施办法，要求报名时已获硕士学位及至少5年全职教育相关工作经历；不能作为应届硕士学博渠道。学博待核实。"
       ],
       "monitorUrls": [
-        "https://yjsy.hebtu.edu.cn"
+        "https://yjsy.hebtu.edu.cn",
+        "https://yjsy.hebtu.edu.cn/a/2026/12/14/58B03C8DA0484A4CB54F650DA04E4265.html",
+        "https://yjsy.hebtu.edu.cn/a/2026/12/11/361AEF63C90E4E0B9DA6946193EBF282.html",
+        "https://yjsy.hebtu.edu.cn/a/2026/12/11/26A26427F28C40CE9D9B93798E094DCF.html",
+        "https://jyxy.hebtu.edu.cn/a/2026/12/11/42A88A4121114DEB9E98E69F7C1182BE.html"
       ],
       "priority": false,
       "coverage": "candidate",
       "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "eligibility": "此专博渠道不适用于应届硕士",
       "officialDownloads": {
         "items": [
           {
@@ -4027,6 +4122,12 @@
             "url": "https://www.hebtu.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://yjsy.hebtu.edu.cn/a/2026/12/14/58B03C8DA0484A4CB54F650DA04E4265.html",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -4115,7 +4216,15 @@
             ]
           }
         ]
-      }
+      },
+      "futureBatches": [
+        {
+          "type": "教育博士 Ed.D. 专业学位（已获硕士及工作经验要求）",
+          "open": "2026-12-15",
+          "close": "2027-01-05",
+          "source": "https://jyxy.hebtu.edu.cn/a/2026/12/11/42A88A4121114DEB9E98E69F7C1182BE.html"
+        }
+      ]
     },
     {
       "id": "sxu",
@@ -4822,23 +4931,29 @@
       "name": "东北师范大学",
       "city": "吉林",
       "province": "吉林",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育学部",
       "cycle": "2027",
       "portal": "https://www.nenu.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
+      "track": "学术博士 · 普通申请—考核（具体资格见细则）",
+      "status": "open",
+      "scope": "第一批学术学位申请—考核已截止；次年春季教育学部专业博士，学博后续待确认。",
+      "verifiedAt": "2026-12-20",
       "charter": [],
       "catalogue": [],
-      "rules": [],
+      "rules": [
+        {
+          "title": "2027官方公告（2026-11-05）",
+          "url": "https://yjsy.nenu.edu.cn/info/1211/11367.htm",
+          "kind": "官方资料"
+        }
+      ],
       "advisor": [],
       "quota": "待核实",
       "registration": {
-        "open": null,
-        "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "open": "2026-11-06T09:00:00+08:00",
+        "close": "2026-11-26T15:00:00+08:00",
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "第一批学术学位申请—考核已截止；次年春季教育学部专业博士，学博后续待确认。"
       },
       "platform": [],
       "mail": {
@@ -4851,16 +4966,18 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。",
+        "2026-12-20核实：第一批学术学位申请—考核已截止；次年春季教育学部专业博士，学博后续待确认。"
       ],
       "monitorUrls": [
         "https://yjsy.nenu.edu.cn",
-        "https://edu.nenu.edu.cn"
+        "https://edu.nenu.edu.cn",
+        "https://yjsy.nenu.edu.cn/info/1211/11367.htm"
       ],
       "priority": false,
-      "coverage": "candidate",
+      "coverage": "confirmed",
       "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "eligibility": "普通申请—考核；须符合院系资格",
       "officialDownloads": {
         "items": [
           {
@@ -4868,6 +4985,12 @@
             "url": "https://www.nenu.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://yjsy.nenu.edu.cn/info/1211/11367.htm",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -5383,25 +5506,46 @@
       "name": "上海师范大学",
       "city": "上海",
       "province": "上海",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育学院",
       "cycle": "2027",
       "portal": "https://www.shnu.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
-      "charter": [],
-      "catalogue": [],
-      "rules": [],
+      "track": "学术博士 · 普通申请—考核（具体资格见细则）",
+      "status": "open",
+      "scope": "教育学0401拟36人（包含各类别）；教育博士0451拟28人，分别展示。校级报名12月7日至3月4日，具体学院条件另查。",
+      "verifiedAt": "2026-12-20",
+      "charter": [
+        {
+          "title": "2027招生简章",
+          "url": "https://yjsc.shnu.edu.cn/2a/3c/c17243a862780/page.htm"
+        }
+      ],
+      "catalogue": [
+        {
+          "title": "2027专业目录",
+          "url": "https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_bs_wz.aspx"
+        }
+      ],
+      "rules": [
+        {
+          "title": "2027博士报考操作说明（2026-12-04）",
+          "url": "https://yjsc.shnu.edu.cn/2b/49/c17205a863049/page.htm",
+          "kind": "官方资料"
+        }
+      ],
       "advisor": [],
-      "quota": "待核实",
+      "quota": "0401教育学院拟36人；0451专业博士28人（均非普通招考独占名额）",
       "registration": {
-        "open": null,
-        "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "open": "2026-12-07",
+        "close": "2027-03-04",
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "教育学0401拟36人（包含各类别）；教育博士0451拟28人，分别展示。校级报名12月7日至3月4日，具体学院条件另查。"
       },
-      "platform": [],
+      "platform": [
+        {
+          "title": "博士网报系统",
+          "url": "https://gr.shnu.edu.cn/zsgl/bswb/index.aspx"
+        }
+      ],
       "mail": {
         "date": null,
         "precision": "待核实",
@@ -5412,16 +5556,21 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。",
+        "2026-12-20核实：教育学0401拟36人（包含各类别）；教育博士0451拟28人，分别展示。校级报名12月7日至3月4日，具体学院条件另查。",
+        "2026-12-04报名操作说明；上传PDF，缴费截止同为2027年3月4日；应届硕士可不上传硕士论文。"
       ],
       "monitorUrls": [
         "https://yjsc.shnu.edu.cn",
-        "https://jykx.shnu.edu.cn"
+        "https://jykx.shnu.edu.cn",
+        "https://yjsc.shnu.edu.cn/2b/49/c17205a863049/page.htm",
+        "https://yjsc.shnu.edu.cn/2a/3c/c17243a862780/page.htm",
+        "https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_bs_wz.aspx"
       ],
       "priority": false,
-      "coverage": "candidate",
+      "coverage": "confirmed",
       "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "eligibility": "校级允许应届硕士，学院资格另核实；学博与Ed.D.分列。",
       "officialDownloads": {
         "items": [
           {
@@ -5429,6 +5578,12 @@
             "url": "https://www.shnu.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://yjsc.shnu.edu.cn/2b/49/c17205a863049/page.htm",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -6814,14 +6969,13 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。",
-        "已查到教育学博士授权依据；不代表2027招生。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。"
       ],
       "monitorUrls": [
         "https://yjsb.wzu.edu.cn"
       ],
       "priority": false,
-      "coverage": "authorized",
+      "coverage": "candidate",
       "researchRequirement": "待核实",
       "eligibility": "待核实",
       "officialDownloads": {
@@ -6835,7 +6989,6 @@
         ],
         "notice": "待核实2027年资料下载入口"
       },
-      "authorizationSource": "https://www.moe.gov.cn/srcsite/A22/yjss_xwgl/moe_818/202411/W020241107528569554903.pdf",
       "materials": {
         "status": "pending",
         "verifiedAt": null,
@@ -7487,23 +7640,29 @@
       "name": "福建师范大学",
       "city": "福建",
       "province": "福建",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育学院",
       "cycle": "2027",
       "portal": "https://www.fjnu.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
+      "track": "学术博士 · 普通申请—考核（具体资格见细则）",
+      "status": "open",
+      "scope": "学术博士第一批已截止；第二批教育学院为专业学位博士，不得混作学博。",
+      "verifiedAt": "2026-12-20",
       "charter": [],
       "catalogue": [],
-      "rules": [],
+      "rules": [
+        {
+          "title": "2027官方公告（2026-11-19）",
+          "url": "https://yjsy.fjnu.edu.cn/f7/65/c4225a456549/page.htm",
+          "kind": "官方资料"
+        }
+      ],
       "advisor": [],
       "quota": "待核实",
       "registration": {
-        "open": null,
-        "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "open": "2026-11-24T10:00:00+08:00",
+        "close": "2026-12-15T17:00:00+08:00",
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "学术博士第一批已截止；第二批教育学院为专业学位博士，不得混作学博。"
       },
       "platform": [],
       "mail": {
@@ -7516,15 +7675,17 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。",
+        "2026-12-20核实：学术博士第一批已截止；第二批教育学院为专业学位博士，不得混作学博。"
       ],
       "monitorUrls": [
-        "https://yjsy.fjnu.edu.cn"
+        "https://yjsy.fjnu.edu.cn",
+        "https://yjsy.fjnu.edu.cn/f7/65/c4225a456549/page.htm"
       ],
       "priority": false,
-      "coverage": "candidate",
+      "coverage": "confirmed",
       "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "eligibility": "普通招考应届硕士须全日制非定向、基本学制3年，年龄不超过35岁等，详见章程。",
       "officialDownloads": {
         "items": [
           {
@@ -7532,6 +7693,12 @@
             "url": "https://www.fjnu.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://yjsy.fjnu.edu.cn/f7/65/c4225a456549/page.htm",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -7620,30 +7787,49 @@
             ]
           }
         ]
-      }
+      },
+      "futureBatches": [
+        {
+          "type": "教育博士 Ed.D.（非学博）",
+          "open": "2027-03-16T10:00:00+08:00",
+          "close": "2027-03-31T17:00:00+08:00",
+          "source": "https://yjsy.fjnu.edu.cn/f7/65/c4225a456549/page.htm"
+        }
+      ]
     },
     {
       "id": "jxnu",
       "name": "江西师范大学",
       "city": "江西",
       "province": "江西",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育学院",
       "cycle": "2027",
       "portal": "https://www.jxnu.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
+      "track": "学术博士 · 普通申请—考核（具体资格见细则）",
+      "status": "school-only",
+      "scope": "目录确认040100全日制；第一批不包含教育学院，其他专业拟2027年4月启动，日期待公布。",
+      "verifiedAt": "2026-12-20",
       "charter": [],
-      "catalogue": [],
-      "rules": [],
+      "catalogue": [
+        {
+          "title": "2027博士目录（含教育学原理、高等教育学）",
+          "url": "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
+        }
+      ],
+      "rules": [
+        {
+          "title": "2027官方公告（2026-11-19）",
+          "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+          "kind": "官方资料"
+        }
+      ],
       "advisor": [],
       "quota": "待核实",
       "registration": {
         "open": null,
         "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "目录确认040100全日制；第一批不包含教育学院，其他专业拟2027年4月启动，日期待公布。"
       },
       "platform": [],
       "mail": {
@@ -7656,15 +7842,18 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。",
+        "2026-12-20核实：目录确认040100全日制；第一批不包含教育学院，其他专业拟2027年4月启动，日期待公布。"
       ],
       "monitorUrls": [
-        "https://graduate.jxnu.edu.cn"
+        "https://graduate.jxnu.edu.cn",
+        "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+        "https://yz.jxnu.edu.cn/_upload/article/files/25/20/34a552e94ecf82a8576aeae77d36/03851aec-0339-4b13-b7d1-fd307fe536ae.pdf"
       ],
       "priority": false,
-      "coverage": "candidate",
+      "coverage": "confirmed",
       "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "eligibility": "普通申请—考核；须符合院系资格",
       "officialDownloads": {
         "items": [
           {
@@ -7672,6 +7861,12 @@
             "url": "https://www.jxnu.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://yz.jxnu.edu.cn/2026/1119/c6237a299676/page.htm",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -7907,23 +8102,29 @@
       "name": "山东师范大学",
       "city": "山东",
       "province": "山东",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育学部",
       "cycle": "2027",
       "portal": "https://www.sdnu.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
+      "track": "校级通知，教育学招生渠道待核实",
+      "status": "school-only",
+      "scope": "学校报名通知列教育学部为2027年2月春季学期；具体学博日期/资格待院系公告。",
+      "verifiedAt": "2026-12-20",
       "charter": [],
       "catalogue": [],
-      "rules": [],
+      "rules": [
+        {
+          "title": "2027官方公告（2026-12-19）",
+          "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+          "kind": "官方资料"
+        }
+      ],
       "advisor": [],
       "quota": "待核实",
       "registration": {
         "open": null,
         "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "学校报名通知列教育学部为2027年2月春季学期；具体学博日期/资格待院系公告。"
       },
       "platform": [],
       "mail": {
@@ -7936,15 +8137,17 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。",
+        "2026-12-20核实：学校报名通知列教育学部为2027年2月春季学期；具体学博日期/资格待院系公告。"
       ],
       "monitorUrls": [
-        "https://www.yjs.sdnu.edu.cn"
+        "https://www.yjs.sdnu.edu.cn",
+        "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm"
       ],
       "priority": false,
       "coverage": "candidate",
       "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "eligibility": "教育学具体资格待核实",
       "officialDownloads": {
         "items": [
           {
@@ -7952,6 +8155,12 @@
             "url": "https://www.sdnu.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://www.yjszs.sdnu.edu.cn/info/1014/5475.htm",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -8636,14 +8845,13 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。",
-        "已查到教育学博士授权依据；不代表2027招生。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。"
       ],
       "monitorUrls": [
         "https://www.htu.edu.cn"
       ],
       "priority": false,
-      "coverage": "authorized",
+      "coverage": "candidate",
       "researchRequirement": "待核实",
       "eligibility": "待核实",
       "officialDownloads": {
@@ -8657,7 +8865,6 @@
         ],
         "notice": "待核实2027年资料下载入口"
       },
-      "authorizationSource": "https://www.moe.gov.cn/srcsite/A22/yjss_xwgl/moe_818/202411/W020241107528569554903.pdf",
       "materials": {
         "status": "pending",
         "verifiedAt": null,
@@ -9058,14 +9265,13 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。",
-        "已查到教育学博士授权依据；不代表2027招生。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。"
       ],
       "monitorUrls": [
         "https://www.scuec.edu.cn"
       ],
       "priority": false,
-      "coverage": "authorized",
+      "coverage": "candidate",
       "researchRequirement": "待核实",
       "eligibility": "待核实",
       "officialDownloads": {
@@ -9079,7 +9285,6 @@
         ],
         "notice": "待核实2027年资料下载入口"
       },
-      "authorizationSource": "https://www.moe.gov.cn/srcsite/A22/yjss_xwgl/moe_818/202411/W020241107528569554903.pdf",
       "materials": {
         "status": "pending",
         "verifiedAt": null,
@@ -9311,23 +9516,29 @@
       "name": "湖南大学",
       "city": "湖南",
       "province": "湖南",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育相关院系待核实",
       "cycle": "2027",
       "portal": "https://www.hnu.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
+      "track": "校级通知，教育学招生渠道待核实",
+      "status": "school-only",
+      "scope": "校级第一批全日制非定向普通招考，编号申请12月28日17:00截止，填报缴费12月30日17:00截止；教育学专业待核实。",
+      "verifiedAt": "2026-12-20",
       "charter": [],
       "catalogue": [],
-      "rules": [],
+      "rules": [
+        {
+          "title": "2027官方公告（2026-12-13）",
+          "url": "https://gra.hnu.edu.cn/info/1075/10687.htm",
+          "kind": "官方资料"
+        }
+      ],
       "advisor": [],
       "quota": "待核实",
       "registration": {
-        "open": null,
-        "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "open": "2026-12-14",
+        "close": "2026-12-28T17:00:00+08:00",
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "校级第一批全日制非定向普通招考，编号申请12月28日17:00截止，填报缴费12月30日17:00截止；教育学专业待核实。"
       },
       "platform": [],
       "mail": {
@@ -9340,15 +9551,17 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。",
+        "2026-12-20核实：校级第一批全日制非定向普通招考，编号申请12月28日17:00截止，填报缴费12月30日17:00截止；教育学专业待核实。"
       ],
       "monitorUrls": [
-        "https://gra.hnu.edu.cn"
+        "https://gra.hnu.edu.cn",
+        "https://gra.hnu.edu.cn/info/1075/10687.htm"
       ],
       "priority": false,
       "coverage": "candidate",
       "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "eligibility": "教育学具体资格待核实",
       "officialDownloads": {
         "items": [
           {
@@ -9356,6 +9569,12 @@
             "url": "https://www.hnu.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://gra.hnu.edu.cn/info/1075/10687.htm",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -9483,7 +9702,8 @@
         "尚未确认2027年普通申请—考核是否面向应届硕士。"
       ],
       "monitorUrls": [
-        "https://yjsy.gzhu.edu.cn"
+        "https://yjsy.gzhu.edu.cn",
+        "https://jyxy.gzhu.edu.cn/yjsjy/yjszs/bszs.htm"
       ],
       "priority": false,
       "coverage": "candidate",
@@ -9591,23 +9811,29 @@
       "name": "中山大学",
       "city": "广东",
       "province": "广东",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育相关院系待核实",
       "cycle": "2027",
       "portal": "https://www.sysu.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
+      "track": "校级通知，教育学招生渠道待核实",
+      "status": "school-only",
+      "scope": "校级系统12月20日24:00截止，实际以院系简章为准；教育相关专业、名额尚待核实。",
+      "verifiedAt": "2026-12-20",
       "charter": [],
       "catalogue": [],
-      "rules": [],
+      "rules": [
+        {
+          "title": "2027官方公告（2026-11（具体日待核实））",
+          "url": "https://graduate.sysu.edu.cn/zsw/article/548",
+          "kind": "官方资料"
+        }
+      ],
       "advisor": [],
       "quota": "待核实",
       "registration": {
-        "open": null,
-        "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "open": "2026-11-23T10:00:00+08:00",
+        "close": "2026-12-21T00:00:00+08:00",
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "校级系统12月20日24:00截止，实际以院系简章为准；教育相关专业、名额尚待核实。"
       },
       "platform": [],
       "mail": {
@@ -9620,15 +9846,17 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。",
+        "2026-12-20核实：校级系统12月20日24:00截止，实际以院系简章为准；教育相关专业、名额尚待核实。"
       ],
       "monitorUrls": [
-        "https://graduate.sysu.edu.cn"
+        "https://graduate.sysu.edu.cn",
+        "https://graduate.sysu.edu.cn/zsw/article/548"
       ],
       "priority": false,
       "coverage": "candidate",
       "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "eligibility": "教育学具体资格待核实",
       "officialDownloads": {
         "items": [
           {
@@ -9636,6 +9864,12 @@
             "url": "https://www.sysu.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://graduate.sysu.edu.cn/zsw/article/548",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -10291,23 +10525,34 @@
       "name": "西南大学",
       "city": "重庆",
       "province": "重庆",
-      "unit": "教育学相关院系（待核实）",
+      "unit": "教育学部",
       "cycle": "2027",
       "portal": "https://www.swu.edu.cn",
-      "track": "0401 / 0451 / 相关方向待分类核实",
-      "status": "pending",
-      "scope": "候选监测院校；2027招生资格、类型及名额尚未核实",
-      "verifiedAt": null,
-      "charter": [],
+      "track": "学术博士 · 普通申请—考核（具体资格见细则）",
+      "status": "open",
+      "scope": "学术学位实施细则已发布；学校秋季批次11月17日至12月15日。学院正文为图片，具体条件及后续批次待核实。",
+      "verifiedAt": "2026-12-20",
+      "charter": [
+        {
+          "title": "秋季批次报名通知",
+          "url": "https://yz.swu.edu.cn/info/1009/3605.htm"
+        }
+      ],
       "catalogue": [],
-      "rules": [],
+      "rules": [
+        {
+          "title": "2027官方公告（2026-11-20）",
+          "url": "https://jyxb.swu.edu.cn/info/1136/9777.htm",
+          "kind": "官方资料"
+        }
+      ],
       "advisor": [],
       "quota": "待核实",
       "registration": {
-        "open": null,
-        "close": null,
-        "precision": "待核实",
-        "note": "不得依据历史招生推断"
+        "open": "2026-11-17",
+        "close": "2026-12-15",
+        "precision": "官方日期；未注明小时不作推断",
+        "note": "学术学位实施细则已发布；学校秋季批次11月17日至12月15日。学院正文为图片，具体条件及后续批次待核实。"
       },
       "platform": [],
       "mail": {
@@ -10321,16 +10566,19 @@
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
         "尚未确认2027年普通申请—考核是否面向应届硕士。",
-        "已查到教育学博士授权依据；不代表2027招生。"
+        "已查到教育学博士授权依据；不代表2027招生。",
+        "2026-12-20核实：学术学位实施细则已发布；学校秋季批次11月17日至12月15日。学院正文为图片，具体条件及后续批次待核实。"
       ],
       "monitorUrls": [
         "https://yz.swu.edu.cn",
-        "https://jyxb.swu.edu.cn"
+        "https://jyxb.swu.edu.cn",
+        "https://jyxb.swu.edu.cn/info/1136/9777.htm",
+        "https://yz.swu.edu.cn/info/1009/3605.htm"
       ],
       "priority": false,
-      "coverage": "authorized",
+      "coverage": "confirmed",
       "researchRequirement": "待核实",
-      "eligibility": "待核实",
+      "eligibility": "普通申请—考核；须符合院系资格",
       "officialDownloads": {
         "items": [
           {
@@ -10338,6 +10586,12 @@
             "url": "https://www.swu.edu.cn",
             "kind": "portal",
             "edition": "current"
+          },
+          {
+            "title": "2027招生公告及附件",
+            "url": "https://jyxb.swu.edu.cn/info/1136/9777.htm",
+            "kind": "notice",
+            "edition": "2027"
           }
         ],
         "notice": "待核实2027年资料下载入口"
@@ -11163,14 +11417,13 @@
       "funding": "待核实",
       "notes": [
         "招生及学院子域名为待验证监测入口；访问失败请从学校主页进入。",
-        "尚未确认2027年普通申请—考核是否面向应届硕士。",
-        "已查到教育学博士授权依据；不代表2027招生。"
+        "尚未确认2027年普通申请—考核是否面向应届硕士。"
       ],
       "monitorUrls": [
         "https://grs.ynnu.edu.cn"
       ],
       "priority": false,
-      "coverage": "authorized",
+      "coverage": "candidate",
       "researchRequirement": "待核实",
       "eligibility": "待核实",
       "officialDownloads": {
@@ -11184,7 +11437,6 @@
         ],
         "notice": "待核实2027年资料下载入口"
       },
-      "authorizationSource": "https://grs.ynnu.edu.cn/info/1029/1137.htm",
       "materials": {
         "status": "pending",
         "verifiedAt": null,

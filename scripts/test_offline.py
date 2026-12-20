@@ -1,10 +1,12 @@
 """Offline sanity test for conservative change-monitor behavior."""
 import importlib.util
+import sys
 import json
 import tempfile
 from pathlib import Path
 from unittest.mock import patch
 root=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(root/'scripts'))
 spec=importlib.util.spec_from_file_location('check_sources',root/'scripts/check_sources.py')
 mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
 class Response:
@@ -19,7 +21,7 @@ def html(variant):
 
 with tempfile.TemporaryDirectory() as tmp:
     t=Path(tmp);(t/'data').mkdir();(t/'docs/data').mkdir(parents=True)
-    (t/'data/schools.json').write_text(json.dumps({'schools':[{'id':'demo','name':'测试大学','monitorUrls':['https://demo.edu.cn/notice/']}]}),encoding='utf8')
+    (t/'data/schools.json').write_text(json.dumps({'schools':[{'id':'demo','name':'测试大学','portal':'https://demo.edu.cn','monitorUrls':['https://demo.edu.cn/notice/']}]}),encoding='utf8')
     mod.DATA_FILE=t/'data/schools.json';mod.STATE_FILE=t/'data/source_state.json';mod.OUT_FILE=t/'docs/data/monitor.json'
     with patch.object(mod.requests,'get',lambda *a,**k:Response(html(False))):
         assert mod.main()==0
@@ -29,5 +31,6 @@ with tempfile.TemporaryDirectory() as tmp:
     result=json.loads(mod.OUT_FILE.read_text())
     assert len(result['changes'])==1, result
     assert len(result['discovered'])==1,result
-    assert result['summary']['ok']==1
+    assert result['summary']['ok']==2
+    assert result['noticeEvidence']
 print('Passed: initial check creates baseline; changed official page and new relevant link are flagged as unverified.')
