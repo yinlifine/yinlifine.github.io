@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T22:53:35Z",
+  "generatedAt": "2026-12-26T05:51:29Z",
   "summary": {
-    "ok": 502,
-    "failed": 102
+    "ok": 499,
+    "failed": 98
   },
   "changes": [
     {
@@ -10,7 +10,7 @@
       "schoolName": "西南交通大学",
       "url": "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsList&viewType=secondStyle&selectType=smallType&keyWord=22251884ACC79046",
       "title": "西南交通大学研究生招生网-学在交大",
-      "detectedAt": "2026-12-25T22:53:35Z",
+      "detectedAt": "2026-12-26T05:51:29Z",
       "status": "unverified"
     },
     {
@@ -18,7 +18,47 @@
       "schoolName": "西南交通大学",
       "url": "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsList",
       "title": "西南交通大学研究生招生网-新闻列表",
-      "detectedAt": "2026-12-25T22:53:35Z",
+      "detectedAt": "2026-12-26T05:51:29Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "suda",
+      "schoolName": "苏州大学",
+      "url": "https://yjs.suda.edu.cn/8385/list.htm",
+      "title": "博士招生",
+      "detectedAt": "2026-12-26T05:51:29Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "scuec",
+      "schoolName": "中南民族大学",
+      "url": "https://www.scuec.edu.cn",
+      "title": "中南民族大学",
+      "detectedAt": "2026-12-26T05:51:29Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "htu",
+      "schoolName": "河南师范大学",
+      "url": "https://www.htu.edu.cn",
+      "title": "河南师范大学主页",
+      "detectedAt": "2026-12-26T05:51:29Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "nenu",
+      "schoolName": "东北师范大学",
+      "url": "https://yjsy.nenu.edu.cn",
+      "title": "东北师范大学研究生院",
+      "detectedAt": "2026-12-26T05:51:29Z",
+      "status": "unverified"
+    },
+    {
+      "schoolId": "hbu",
+      "schoolName": "河北大学",
+      "url": "https://yjsy.hbu.edu.cn",
+      "title": "河北大学-研究生院",
+      "detectedAt": "2026-12-26T05:51:29Z",
       "status": "unverified"
     },
     {
@@ -118,14 +158,6 @@
       "status": "unverified"
     },
     {
-      "schoolId": "scuec",
-      "schoolName": "中南民族大学",
-      "url": "https://www.scuec.edu.cn",
-      "title": "中南民族大学",
-      "detectedAt": "2026-12-25T13:45:11Z",
-      "status": "unverified"
-    },
-    {
       "schoolId": "whu",
       "schoolName": "武汉大学",
       "url": "https://gs.whu.edu.cn",
@@ -134,26 +166,10 @@
       "status": "unverified"
     },
     {
-      "schoolId": "htu",
-      "schoolName": "河南师范大学",
-      "url": "https://www.htu.edu.cn",
-      "title": "河南师范大学主页",
-      "detectedAt": "2026-12-25T13:45:11Z",
-      "status": "unverified"
-    },
-    {
       "schoolId": "qdu",
       "schoolName": "青岛大学",
       "url": "https://grad.qdu.edu.cn",
       "title": "青岛大学研究生院",
-      "detectedAt": "2026-12-25T13:45:11Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "nenu",
-      "schoolName": "东北师范大学",
-      "url": "https://yjsy.nenu.edu.cn",
-      "title": "东北师范大学研究生院",
       "detectedAt": "2026-12-25T13:45:11Z",
       "status": "unverified"
     },
@@ -294,14 +310,6 @@
       "status": "unverified"
     },
     {
-      "schoolId": "hbu",
-      "schoolName": "河北大学",
-      "url": "https://yjsy.hbu.edu.cn",
-      "title": "河北大学-研究生院",
-      "detectedAt": "2026-12-25T05:58:31Z",
-      "status": "unverified"
-    },
-    {
       "schoolId": "buaa",
       "schoolName": "北京航空航天大学",
       "url": "https://hss.buaa.edu.cn",
@@ -322,14 +330,6 @@
       "schoolName": "同济大学",
       "url": "https://yz.tongji.edu.cn/info/1011/4294.htm",
       "title": "2027年各类专项博士招生通知汇总（更新中）-同济大学研究生招生网",
-      "detectedAt": "2026-12-24T13:51:50Z",
-      "status": "unverified"
-    },
-    {
-      "schoolId": "suda",
-      "schoolName": "苏州大学",
-      "url": "https://yjs.suda.edu.cn/8385/list.htm",
-      "title": "博士招生",
       "detectedAt": "2026-12-24T13:51:50Z",
       "status": "unverified"
     },
@@ -5271,13 +5271,13 @@
       "schoolId": "buaa",
       "url": "https://yzb.buaa.edu.cn",
       "ok": false,
-      "error": "Unicode strings with encoding declaration are not supported. Please use bytes input or XML fragments without declaration."
+      "error": "HTTPSConnectionPool(host='yzb.buaa.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='yzb.buaa.edu.cn', port=443): Failed to establish a new connection: [Errno 101] "
     },
     {
       "schoolId": "buaa",
       "url": "https://hss.buaa.edu.cn",
-      "ok": true,
-      "title": "北京航空航天大学 人文社会科学学院(公共管理学院)"
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='hss.buaa.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hss.buaa.edu.cn', port=443): Failed to establish a new connection: [Errno 101] "
     },
     {
       "schoolId": "ruc",
@@ -5301,7 +5301,7 @@
       "schoolId": "bfsu",
       "url": "https://ie.bfsu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x7fd5f1e28e90>, 'Connection to ie.bfsu.edu.cn ti"
+      "error": "HTTPSConnectionPool(host='ie.bfsu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ie.bfsu.edu.cn', port=443) at 0x7f5bf84f9460>, 'Connection to ie.bfsu.edu.cn ti"
     },
     {
       "schoolId": "tju",
@@ -5433,7 +5433,7 @@
       "schoolId": "jlnu",
       "url": "https://web.jlnu.edu.cn",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x7fd5f1e7f140>, 'Connection to web.jlnu.edu.cn"
+      "error": "HTTPSConnectionPool(host='web.jlnu.edu.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.jlnu.edu.cn', port=443) at 0x7f5bf4311fa0>, 'Connection to web.jlnu.edu.cn"
     },
     {
       "schoolId": "hrbnu",
@@ -5684,8 +5684,8 @@
     {
       "schoolId": "gzhu",
       "url": "https://jyxy.gzhu.edu.cn/yjsjy/yjszs/bszs.htm",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='jyxy.gzhu.edu.cn', port=443): Read timed out. (read timeout=18)"
+      "ok": true,
+      "title": "博士招生-广州大学教育学院"
     },
     {
       "schoolId": "sysu",
@@ -5756,8 +5756,8 @@
     {
       "schoolId": "sicnu",
       "url": "https://yjsc.sicnu.edu.cn",
-      "ok": false,
-      "error": "483 Client Error:  for url: https://yjsc.sicnu.edu.cn/"
+      "ok": true,
+      "title": "四川师范大学研究生院"
     },
     {
       "schoolId": "swjtu",
@@ -6112,24 +6112,6 @@
       "url": "https://yz.tsinghua.edu.cn/zsxx/bszs/jzml.htm",
       "ok": true,
       "title": "简章目录-清华研究生招生网"
-    },
-    {
-      "schoolId": "buaa",
-      "url": "https://hss.buaa.edu.cn/ggfw/bszs.htm",
-      "ok": true,
-      "title": "博士招生-北京航空航天大学 人文社会科学学院(公共管理学院)"
-    },
-    {
-      "schoolId": "buaa",
-      "url": "https://hss.buaa.edu.cn/info/1058/3697.htm",
-      "ok": true,
-      "title": "北京航空航天大学人文社会科学学院（公共管理学院）招收2027年公共管理专业硕士（MPA）招生简章-北京航空航天大学 人文社会科学学院(公共管理学院)"
-    },
-    {
-      "schoolId": "buaa",
-      "url": "https://hss.buaa.edu.cn/info/1058/3696.htm",
-      "ok": true,
-      "title": "北京航空航天大学人文社会科学学院（公共管理学院）2026年“国优计划”第二学位遴选生报名通知-北京航空航天大学 人文社会科学学院(公共管理学院)"
     },
     {
       "schoolId": "ruc",
@@ -6638,8 +6620,8 @@
     {
       "schoolId": "gzhu",
       "url": "https://yjsy.gzhu.edu.cn/info/1015/113811.htm",
-      "ok": true,
-      "title": "广州大学关于给予AKASH SURESH PATIL等4名超最长学习年限研究生退学处理的公告-广州大学研究生院"
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='yjsy.gzhu.edu.cn', port=443): Read timed out. (read timeout=18)"
     },
     {
       "schoolId": "gzhu",
@@ -6742,6 +6724,12 @@
       "url": "https://graduate.cqnu.edu.cn/xwgz/tzgg.htm",
       "ok": true,
       "title": "通知公告-重庆师范大学研究生院"
+    },
+    {
+      "schoolId": "sicnu",
+      "url": "https://yjsc.sicnu.edu.cn/p/23/",
+      "ok": true,
+      "title": "招生新闻 - 四川师范大学研究生院"
     },
     {
       "schoolId": "swjtu",
@@ -7296,12 +7284,6 @@
       "title": "招生目录"
     },
     {
-      "schoolId": "buaa",
-      "url": "https://hss.buaa.edu.cn/info/1061/4051.htm",
-      "ok": true,
-      "title": "北京航空航天大学人文社会科学学院（公共管理学院）2027年全日制博士研究生招生工作方案-北京航空航天大学 人文社会科学学院(公共管理学院)"
-    },
-    {
       "schoolId": "ruc",
       "url": "https://pgs.ruc.edu.cn/info/1062/3691.htm",
       "ok": true,
@@ -7790,8 +7772,8 @@
     {
       "schoolId": "gzhu",
       "url": "https://yjsy.gzhu.edu.cn/info/1006/114751.htm",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='yjsy.gzhu.edu.cn', port=443): Read timed out. (read timeout=18)"
+      "ok": true,
+      "title": "广州大学2027年“少数民族高层次骨干人才计划”博士研究生招生简章-广州大学研究生院"
     },
     {
       "schoolId": "gzhu",
@@ -7968,12 +7950,6 @@
       "title": "综合信息平台"
     },
     {
-      "schoolId": "buaa",
-      "url": "https://hss.buaa.edu.cn/info/1020/4052.htm",
-      "ok": true,
-      "title": "北京航空航天大学人文社会科学学院（公共管理学院）2027年全日制博士研究生招生工作方案-北京航空航天大学 人文社会科学学院(公共管理学院)"
-    },
-    {
       "schoolId": "bfsu",
       "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
       "ok": true,
@@ -8031,7 +8007,7 @@
       "schoolId": "suda",
       "url": "https://yjs.suda.edu.cn/23/9a/c8385a730010/page.htm",
       "ok": true,
-      "title": "各基层研究生培养单位2027年全日制博士研究生招生硕博连读/“申请-考核”制实施细则（持续更新）"
+      "title": "各基层研究生培养单位2027年全日制博士研究生招生硕博连读/“申请-考核”制实施细则"
     },
     {
       "schoolId": "suda",
@@ -8290,24 +8266,6 @@
       "url": "http://yzb.seu.edu.cn/2026/1209/c6689a593866/page.htm",
       "ok": true,
       "title": "附件：东南大学2027年招收全日制博士研究生综合考核名单公示（陆续发布中）"
-    },
-    {
-      "schoolId": "buaa",
-      "url": "https://hss.buaa.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2057784912&wbfileid=2D5FBDF19AF17F370435B79B73633F50",
-      "ok": false,
-      "error": "提取到的文本过少，可能是动态页面或扫描件"
-    },
-    {
-      "schoolId": "buaa",
-      "url": "https://hss.buaa.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2057784912&wbfileid=2819B0E6A12D5530D5892DE3E3AEA258",
-      "ok": false,
-      "error": "提取到的文本过少，可能是动态页面或扫描件"
-    },
-    {
-      "schoolId": "buaa",
-      "url": "https://hss.buaa.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2057784912&wbfileid=1EB18062F679035C9997492852C0AA82",
-      "ok": false,
-      "error": "提取到的文本过少，可能是动态页面或扫描件"
     },
     {
       "schoolId": "tju",
@@ -8591,7 +8549,7 @@
       "schoolId": "ccnu",
       "url": "https://gs.ccnu.edu.cn/info/1029/7263.htm",
       "title": "华中师范大学2027年博士研究生招生报考须知-华中师范大学研究生院（专业学位管理中心）",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [
         "报名时间报名时间为2026年11月5日10:00至2026年12月1日17:00"
@@ -8603,7 +8561,7 @@
       "schoolId": "ccnu",
       "url": "https://edu.ccnu.edu.cn/info/1020/94241.htm",
       "title": "华中师范大学教育学院2027年博士研究生“申请—考核”制招生工作实施细则-华中师范大学教育学院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8613,7 +8571,7 @@
       "schoolId": "scnu",
       "url": "https://yz.scnu.edu.cn/a/20261116/694.html",
       "title": "2027年申请考核制博士招生实施细则 - 博士简章 - 华南师范大学研究生招生信息网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间节点（以北京时间为准）：网上报名时间：2026年12月1日9:00至2026年12月20日17:00（报名网址：中国研究生招生信息网，https://yz.chsi.com.cn）"
@@ -8625,7 +8583,7 @@
       "schoolId": "xmu",
       "url": "https://ihe.xmu.edu.cn/info/1311/43992.htm",
       "title": "厦门大学教育研究院2027年教育学博士研究生“申请－考核”选拔办法-厦门大学教育研究院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8635,7 +8593,7 @@
       "schoolId": "xmu",
       "url": "https://ihe.xmu.edu.cn/info/1311/44052.htm",
       "title": "教育研究院关于公布 2027 年博士研究生招生计划的通知-厦门大学教育研究院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8645,7 +8603,7 @@
       "schoolId": "xmu",
       "url": "https://zs.xmu.edu.cn/info/1062/37252.htm",
       "title": "厦门大学2027年博士研究生招生章程-厦门大学招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "网上报名时间2026年11月15日0:00-2026年12月5日17:00"
@@ -8657,7 +8615,7 @@
       "schoolId": "bnu",
       "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-004.html",
       "title": "北京师范大学2027年招生专业目录",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8667,7 +8625,7 @@
       "schoolId": "bnu",
       "url": "https://yz.bnu.edu.cn/content/zyml/2027/bszy.html",
       "title": "北京师范大学2027年招生专业目录",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8677,7 +8635,7 @@
       "schoolId": "ecnu",
       "url": "https://ed.ecnu.edu.cn/19/5f/c45914a792927/page.htm",
       "title": "教育学部2027年博士研究生招生工作办法",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [
         "网上报名时间：2026年11月13日9:00-12月11日16:00"
@@ -8689,7 +8647,7 @@
       "schoolId": "ecnu",
       "url": "https://yjszs.ecnu.edu.cn/18/c8/c43265a792776/page.htm",
       "title": "华东师范大学2027年博士研究生招生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年11月13日9:00至12月11日16:00报名网址：https://yjszs-ks.ecnu.edu.cn/logon?zsxm=32.网上报名含提交报名信息、支付报考费两个环节"
@@ -8701,7 +8659,7 @@
       "schoolId": "seu",
       "url": "https://yzb.seu.edu.cn/2026/1103/c6677a588544/page.htm",
       "title": "东南大学2027年全日制博士研究生报名须知",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "网报时间：2026年11月6日12时（中午）---11月30日12时（中午）"
@@ -8713,7 +8671,7 @@
       "schoolId": "zju",
       "url": "https://ai.zju.edu.cn/2026/1020/c90497a3216866/page.htm",
       "title": "浙江大学人工智能学院2027年博士研究生招生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "网上报名时间安排：2027年春季入学硕博连读考生报名：2026年10月20日9:00-2026年11月20日20:00",
@@ -8726,7 +8684,7 @@
       "schoolId": "hust",
       "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
       "title": "华中科技大学关于开展2027年接收推荐免试研究生（含直博生）预报名及复试工作安排的通知",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "internal",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8736,7 +8694,7 @@
       "schoolId": "szu",
       "url": "https://fe.szu.edu.cn/info/1013/4466.htm",
       "title": "深圳大学教育学部2027年“直博生”招生工作实施细则-深圳大学-教育学部",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "internal",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8746,7 +8704,7 @@
       "schoolId": "tju",
       "url": "https://soe.tju.edu.cn/info/1561/7871.htm",
       "title": "天津大学教育学院2027年博士研究生招生办法-天津大学教育学院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [
         "报名时间分别为：秋季学期：2026年10月12日—2026年12月31日(中午12时系统关闭)春季学期：2027年3月1日—2027年4月9日(中午12时系统关闭)报名流程和要求等按照《天津大学2027年博士研究生招生简章》中规定的申请流程执行，请特别留意报"
@@ -8758,7 +8716,7 @@
       "schoolId": "hebtu",
       "url": "https://yjsy.hebtu.edu.cn/a/2026/12/14/58B03C8DA0484A4CB54F650DA04E4265.html",
       "title": "河北师范大学关于2027年博士研究生招生网上报名的通知",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年12月15日-2027年1月5日"
@@ -8770,7 +8728,7 @@
       "schoolId": "hebtu",
       "url": "https://yjsy.hebtu.edu.cn/a/2026/12/11/361AEF63C90E4E0B9DA6946193EBF282.html",
       "title": "河北师范大学2027年博士研究生“申请—考核”制招生工作实施办法",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8780,7 +8738,7 @@
       "schoolId": "hebtu",
       "url": "https://yjsy.hebtu.edu.cn/a/2026/12/11/26A26427F28C40CE9D9B93798E094DCF.html",
       "title": "河北师范大学2027年博士研究生招生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "网上报名时间为2026年12月15日至2027年1月5日，报名事项另行通知"
@@ -8792,7 +8750,7 @@
       "schoolId": "nenu",
       "url": "https://yjsy.nenu.edu.cn/info/1211/11367.htm",
       "title": "东北师范大学2027年各招生学院（部）博士研究生“申请—考核”制实施细则-东北师范大学研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间为2026年11月6日09:00至11月26日15:00【学术学位】101教育学部（点此查看）【学术学位】102政法学院（点此查看）【学术学位】103经济与管理学院（点此查看）【学术学位】106外国语学院（点此查看）【专业学位】108美术学院1356"
@@ -8804,7 +8762,7 @@
       "schoolId": "shnu",
       "url": "https://yjsc.shnu.edu.cn/2b/49/c17205a863049/page.htm",
       "title": "【博士招生】上海师范大学2027年招收攻读博士学位研究生报考操作说明",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名系统开放时间为2026年12月7日—2027年3月4日"
@@ -8816,7 +8774,7 @@
       "schoolId": "shnu",
       "url": "https://yjsc.shnu.edu.cn/2a/3c/c17243a862780/page.htm",
       "title": "【博士招生】上海师范大学2027年博士研究生招生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8826,7 +8784,7 @@
       "schoolId": "fjnu",
       "url": "https://yjsy.fjnu.edu.cn/f7/65/c4225a456549/page.htm",
       "title": "福建师范大学2027年博士研究生招生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年11月24日10:00—12月15日17:00",
@@ -8839,7 +8797,7 @@
       "schoolId": "hnu",
       "url": "https://gra.hnu.edu.cn/info/1075/10687.htm",
       "title": "2027年博士生招生网报公告-湖南大学研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名系统开放时间：编号申请：2026年12月14日至12月28日17时"
@@ -8851,7 +8809,7 @@
       "schoolId": "sysu",
       "url": "https://graduate.sysu.edu.cn/zsw/article/548",
       "title": "中山大学2027年博士研究生招生网上报名通知 | 中山大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间中山大学博士生报名系统开通时间：2026年11月23日10:00至12月20日24:00"
@@ -8863,7 +8821,7 @@
       "schoolId": "swu",
       "url": "https://jyxb.swu.edu.cn/info/1136/9777.htm",
       "title": "教育学部2027年博士研究生“申请-考核制”招生工作实施细则（学术学位）-西南大学教育学部",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "academic",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8873,7 +8831,7 @@
       "schoolId": "swu",
       "url": "https://yz.swu.edu.cn/info/1009/3605.htm",
       "title": "西南大学2027年博士研究生网上报名有关事宜的通知-西南大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间博士研究生招生分批次进行，秋季学期招生批次报名时间为2026年11月17日—2026年12月15日"
@@ -8885,7 +8843,7 @@
       "schoolId": "szu",
       "url": "https://fe.szu.edu.cn/info/1017/4476.htm",
       "title": "深圳大学教育学部2027年“直博生”招生工作实施细则-深圳大学-教育学部",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "internal",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8895,7 +8853,7 @@
       "schoolId": "tju",
       "url": "https://yzb.tju.edu.cn/xwzx/zxxx/202609/t20260914_324699.htm",
       "title": "天津大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8905,7 +8863,7 @@
       "schoolId": "sxu",
       "url": "https://yjszsw.sxu.edu.cn/docs/2026-10/c67dbe1ef6934b2bae3895ea2b111ac3.pdf",
       "title": "山西大学2027年硕士研究生招生考试自命...",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8915,7 +8873,7 @@
       "schoolId": "sxu",
       "url": "https://yjszsw.sxu.edu.cn/docs/2026-09/c3d973d00f8d489d93a47debd8c111cb.pdf",
       "title": "山西大学2027年硕士研究生招生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间考生应在规定时间内登录“中国研究生招生信息网”（网址：https://yz.chsi.com.cn，以下简称“研招网”）按省级教育招生考试机构、报考点以及我校的网报公告要求参加报名，报名时间为2026年10月15日至10月24日（预报名时间为2026"
@@ -8927,7 +8885,7 @@
       "schoolId": "nenu",
       "url": "https://yjsy.nenu.edu.cn/info/1123/11097.htm",
       "title": "东北师范大学2027年硕士研究生招生章程-东北师范大学研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间报名时间为2026年10月15日至10月24日（预报名时间为2026年10月9日至10月12日），每日9:00—22:00"
@@ -8939,7 +8897,7 @@
       "schoolId": "ahnu",
       "url": "https://yz.ahnu.edu.cn/info/1005/10166.htm",
       "title": "教师教育学院2027年硕士研究生招生考试初试科目调整说明-研究生招生信息网-安徽师范大学",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8949,7 +8907,7 @@
       "schoolId": "ahnu",
       "url": "https://yz.ahnu.edu.cn/info/1005/10106.htm",
       "title": "教育科学学院2027年硕士研究生招生考试初试科目调整说明-研究生招生信息网-安徽师范大学",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8959,7 +8917,7 @@
       "schoolId": "henu",
       "url": "https://grs.henu.edu.cn/info/1111/61032.htm",
       "title": "河南大学2027年硕士研究生招生章程-河南大学-研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：预报名时间：2026年10月9日至10月12日，每日9:00—22:00",
@@ -8972,7 +8930,7 @@
       "schoolId": "hunnu",
       "url": "https://yjsy.hunnu.edu.cn/info/1083/16369.htm",
       "title": "湖南师范大学2027年硕士研究生招生章程及自命题科目考试大纲-研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8982,7 +8940,7 @@
       "schoolId": "gznu",
       "url": "https://yjsc.gznu.edu.cn/info/1553/98636.htm",
       "title": "贵州师范大学2027年硕士研究生招生考试参考书目及说明-贵州师范大学研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -8992,7 +8950,7 @@
       "schoolId": "ccnu",
       "url": "https://edu.ccnu.edu.cn/info/1020/25880.htm",
       "title": "国家教材建设重点研究基地 （特殊教育教材建设和管理政策研究） 2026-2027年度博士后招收公告-华中师范大学教育学院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9002,7 +8960,7 @@
       "schoolId": "scnu",
       "url": "http://yz.scnu.edu.cn/a/20261116/694.html",
       "title": "2027年申请考核制博士招生实施细则 - 博士简章 - 华南师范大学研究生招生信息网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间节点（以北京时间为准）：网上报名时间：2026年12月1日9:00至2026年12月20日17:00（报名网址：中国研究生招生信息网，https://yz.chsi.com.cn）"
@@ -9014,7 +8972,7 @@
       "schoolId": "xmu",
       "url": "https://ihe.xmu.edu.cn/info/1311/44002.htm",
       "title": "厦门大学教育研究院2027年教育专业学位博士研究生“申请－考核”选拔办法-厦门大学教育研究院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9024,7 +8982,7 @@
       "schoolId": "xmu",
       "url": "https://ihe.xmu.edu.cn/info/1311/43972.htm",
       "title": "厦门大学教育研究院2027年硕博连读研究生博士入学复试资格选拔工作实施细则-厦门大学教育研究院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "internal",
       "dateEvidence": [
         "报名时间2026年11月15日0:00至2026年12月5日17:00"
@@ -9036,7 +8994,7 @@
       "schoolId": "xmu",
       "url": "https://zs.xmu.edu.cn/info/1061/37422.htm",
       "title": "厦门大学2027年“少数民族高层次骨干人才计划”博士研究生招生报考须知-厦门大学招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间为2026年11月15日0:00-12月5日17:00"
@@ -9048,7 +9006,7 @@
       "schoolId": "xmu",
       "url": "https://zs.xmu.edu.cn/info/1061/37372.htm",
       "title": "厦门大学2027年博士研究生招生考试网上报名公告-厦门大学招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年11月15日0:00至12月5日17:00"
@@ -9060,7 +9018,7 @@
       "schoolId": "xmu",
       "url": "https://zs.xmu.edu.cn/info/1061/37352.htm",
       "title": "厦门大学2027年各招生单位博士研究生申请考核选拔办法-厦门大学招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9070,7 +9028,7 @@
       "schoolId": "bnu",
       "url": "https://yz.bnu.edu.cn/detail/fd011790-9f0c-4e16-8f18-211e96f5c61a",
       "title": "北京师范大学2027年招生专业目录",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9080,7 +9038,7 @@
       "schoolId": "bnu",
       "url": "https://yz.bnu.edu.cn/detail/aa1a7f9c-c21b-41ad-bde5-102e8f8ca0ed",
       "title": "2027年博士研究生（本科直博）招生专业目录",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "internal",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9090,7 +9048,7 @@
       "schoolId": "bnu",
       "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsyx.html",
       "title": "北京师范大学2027年招生专业目录",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9100,7 +9058,7 @@
       "schoolId": "bnu",
       "url": "https://yz.bnu.edu.cn/core/ucontent/cmfile?path=file/20261028/2027年专业学位博士研究生学习方式、学制及学费一览表.pdf",
       "title": "2027年专业学位博士研究生学习方式、学制及学费一览表",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9110,7 +9068,7 @@
       "schoolId": "bnu",
       "url": "https://yz.bnu.edu.cn/detail/3c7cdc89-4f88-43f7-b834-22eec70f810d",
       "title": "北京师范大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9120,7 +9078,7 @@
       "schoolId": "cnu",
       "url": "https://grad.cnu.edu.cn/zs1/bszs/7c5b8690b461406f9d14fdc580b70dca.htm",
       "title": "首都师范大学教育学院与未来教师学院2027年教育博士专业学位研究生“申请-考核”制实施细则 -研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9130,7 +9088,7 @@
       "schoolId": "cnu",
       "url": "https://grad.cnu.edu.cn/zs1/bszs/c05f669870c3430799278d395094032c.htm",
       "title": "首都师范大学2027年文学院国际中文教育专业学位博士研究生“申请-考核”制实施细则 -研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9140,7 +9098,7 @@
       "schoolId": "cnu",
       "url": "https://grad.cnu.edu.cn/zs1/bszs/6d680e9e7a82430594a1aa31ed673e0f.htm",
       "title": "首都师范大学2027年学术学位博士研究生招生简章 -研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9150,7 +9108,7 @@
       "schoolId": "cnu",
       "url": "https://grad.cnu.edu.cn/zs1/bszs/0487921f0cf84b519dde454d92d438bf.htm",
       "title": "首都师范大学2027年艺术专业学位博士研究生招生简章 -研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9160,7 +9118,7 @@
       "schoolId": "ecnu",
       "url": "https://yjszs.ecnu.edu.cn/18/d5/c43459a792789/page.htm",
       "title": "华东师范大学2027年博士研究生招生工作办法",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9170,7 +9128,7 @@
       "schoolId": "ecnu",
       "url": "https://yjszs.ecnu.edu.cn/18/ce/c43459a792782/page.htm",
       "title": "华东师范大学2027年博士研究生网上报名提示",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "网上报名时间、方式申请人须于2026年11月13日9:00至2026年12月11日16:00，通过我校研究生报考服务系统进行网上报名，网址：https://yjszs-ks.ecnu.edu.cn/logon?zsxm=3（路径：华东师范大学研究生招生信息网—报"
@@ -9182,7 +9140,7 @@
       "schoolId": "ecnu",
       "url": "https://yjszs.ecnu.edu.cn/18/e8/c43453a792808/page.htm",
       "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间为2026年11月13日9:00-2026年12月11日16:00"
@@ -9194,7 +9152,7 @@
       "schoolId": "seu",
       "url": "https://yzb.seu.edu.cn/2026/1209/c6677a593859/page.htm",
       "title": "东南大学2027年招收全日制博士研究生考核下一阶段工作安排",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9204,7 +9162,7 @@
       "schoolId": "seu",
       "url": "https://gsas.seu.edu.cn/gsxx/bszsxz/202701",
       "title": "公示信息",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9214,7 +9172,7 @@
       "schoolId": "zju",
       "url": "http://www.grs.zju.edu.cn/yjszs/2026/1009/c28499a3212071/page.htm",
       "title": "浙江大学2027年博士研究生招生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "网上报名时间安排：2026年10月20日9:00-2026年11月20日20:00，2027年春季入学硕博连读考生报名",
@@ -9227,7 +9185,7 @@
       "schoolId": "hust",
       "url": "https://gszs.hust.edu.cn/info/1106/4173.htm",
       "title": "华中科技大学2027年面向港澳台地区招收博士研究生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "other",
       "dateEvidence": [
         "报名时间2027年面向港澳台地区研究生招生考试网上报名时间为2027年1月4日至1月11日，每日9:00-22:00"
@@ -9249,7 +9207,7 @@
       "schoolId": "thu",
       "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/c37efd4f-8f49-4590-b1d5-3885af8d38a3",
       "title": "综合信息平台",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9259,7 +9217,7 @@
       "schoolId": "ruc",
       "url": "https://pgs.ruc.edu.cn/info/1062/3690.htm",
       "title": "中国人民银行金融研究所—中国人民大学2027年联合培养博士研究生招生简章-人大研招网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9269,7 +9227,7 @@
       "schoolId": "ruc",
       "url": "https://pgs.ruc.edu.cn/info/1044/3689.htm",
       "title": "中国人民银行金融研究所—中国人民大学2027年联合培养博士研究生招生简章-人大研招网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9289,7 +9247,7 @@
       "schoolId": "bfsu",
       "url": "https://graduate.bfsu.edu.cn/info/1047/4626.htm",
       "title": "北京外国语大学2027年博士研究生招生章程-研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9299,7 +9257,7 @@
       "schoolId": "tju",
       "url": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261026_324807.htm",
       "title": "天津大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [
         "报名时间：第一阶段：2026年10月26日～2026年12月31日（中午12时报名系统关闭）第二阶段：2027年3月1日～2027年4月30日（中午12时报名系统关闭）注：以上任一阶段报名成功均视为有效报名，重复报名无效"
@@ -9311,7 +9269,7 @@
       "schoolId": "tju",
       "url": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261008_324747.htm",
       "title": "天津大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9321,7 +9279,7 @@
       "schoolId": "tju",
       "url": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261019_324756.htm",
       "title": "天津大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名截止时间：2026年11月13日"
@@ -9333,7 +9291,7 @@
       "schoolId": "tju",
       "url": "https://yzb.tju.edu.cn/xwzx/zxxx/202609/t20260908_324696.htm",
       "title": "天津大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9343,7 +9301,7 @@
       "schoolId": "tju",
       "url": "https://yzb.tju.edu.cn/xwzx/zxxx/202609/t20260901_324692.htm",
       "title": "天津大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间为即日起至9月11日，按要求填写信息并提供真实材料"
@@ -9355,7 +9313,7 @@
       "schoolId": "hebtu",
       "url": "https://yjsy.hebtu.edu.cn/a/2026/12/11/49810BE36A8F4CAE8E19A1BE88EB7811.html",
       "title": "河北师范大学2027年博士研究生“申请—考核”制招生工作实施办法",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9365,7 +9323,7 @@
       "schoolId": "hebtu",
       "url": "https://yjsy.hebtu.edu.cn/a/2026/12/11/4C2FA3C55DB64CFEBB5967E0B1AD95E7.html",
       "title": "河北师范大学2027年博士研究生招生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "网上报名时间为2026年12月15日至2027年1月5日，报名事项另行通知"
@@ -9377,7 +9335,7 @@
       "schoolId": "hebtu",
       "url": "https://yjsy.hebtu.edu.cn/dynamic/download.jsp?id=3522106f00af4d4383a045c297c8bd57",
       "title": "1-河北师范大学2027年博士研究生招生专业目录.pdf",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9387,7 +9345,7 @@
       "schoolId": "imnu",
       "url": "https://yjsc.imnu.edu.cn/info/1069/6208.htm",
       "title": "关于2026级博士、硕士研究生2026-2027学年第一学期公共课选课及上课安排的通知-内蒙古师范大学研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9407,7 +9365,7 @@
       "schoolId": "nenu",
       "url": "https://edu.nenu.edu.cn/info/1085/12567.htm",
       "title": "东北师范大学教育学部2027年学术型博士研究生综合考核流程通知-东北师范大学教育学部",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9417,7 +9375,7 @@
       "schoolId": "nenu",
       "url": "https://edu.nenu.edu.cn/info/1085/12317.htm",
       "title": "东北师范大学教育学部2027年学术型博士研究生“申请-考核”制招生选拔工作实施细则-东北师范大学教育学部",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9427,7 +9385,7 @@
       "schoolId": "nenu",
       "url": "https://yjsy.nenu.edu.cn/info/1211/11397.htm",
       "title": "东北师范大学2027年博士研究生招生章程-东北师范大学研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间为2026年11月6日09:00至11月26日15:00"
@@ -9439,7 +9397,7 @@
       "schoolId": "shnu",
       "url": "https://yjsc.shnu.edu.cn/2b/49/c17243a863049/page.htm",
       "title": "【博士招生】上海师范大学2027年招收攻读博士学位研究生报考操作说明",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名系统开放时间为2026年12月7日—2027年3月4日"
@@ -9451,7 +9409,7 @@
       "schoolId": "shnu",
       "url": "https://yjsc.shnu.edu.cn/2b/3b/c17243a863035/page.htm",
       "title": "【博士招生】上海师范大学2027年各学院博士研究生招生工作办法/实施细则、专业目录",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9461,7 +9419,7 @@
       "schoolId": "tongji",
       "url": "https://yz.tongji.edu.cn/info/1011/4293.htm",
       "title": "各学院2027年“申请-考核”制博士生招生实施办法-同济大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名截止时间实施办法链接010-建筑与城市规划学院2026年12月15日17:00https://caup.tongji.edu.cn/62/7b/c33339a418427/page.htm020-土木工程学院2026年12月22日17:00https://c"
@@ -9473,7 +9431,7 @@
       "schoolId": "fudan",
       "url": "https://gsao.fudan.edu.cn/48/80/c15014a804992/page.htm",
       "title": "复旦大学2027年博士研究生招生网上报名须知",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "网上报名时间除另有规定的招生项目外，报名时间为2026年12月10日10:00至2027年1月20日17:00",
@@ -9486,7 +9444,7 @@
       "schoolId": "fudan",
       "url": "https://gsao.fudan.edu.cn/20/82/c15015a794754/page.htm",
       "title": "复旦大学各院系2027年博士研究生申请-考核制选拔办法（持续更新中...)",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9496,7 +9454,7 @@
       "schoolId": "suda",
       "url": "https://yjs.suda.edu.cn/16/6f/c8471a726639/page.htm",
       "title": "关于2027年全国医学博士外语统一考试报名工作的通知",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年12月7日至21日"
@@ -9508,7 +9466,7 @@
       "schoolId": "zjnu",
       "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595427/page.htm",
       "title": "浙江师范大学2027年专业学位博士研究生招生章程",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9518,7 +9476,7 @@
       "schoolId": "zjnu",
       "url": "https://yzw.zjnu.edu.cn/2026/1205/c4968a595426/page.htm",
       "title": "浙江师范大学2027年学术学位博士研究生招生章程",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9528,7 +9486,7 @@
       "schoolId": "zjnu",
       "url": "https://jky.zjnu.edu.cn/2026/1211/c4806a595964/page.htm",
       "title": "浙江师范大学教育学院2027年学术学位博士研究生 “申请-考核”制招生实施细则",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "academic",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9538,7 +9496,7 @@
       "schoolId": "fjnu",
       "url": "http://yjsy.fjnu.edu.cn/f7/67/c17840a456551/page.htm",
       "title": "各学院2027年博士研究生招生选拔考核实施细则、联系方式",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9548,7 +9506,7 @@
       "schoolId": "jxnu",
       "url": "https://chem.jxnu.edu.cn/2026/1124/c13077a299841/page.htm",
       "title": "化学与材料学院2027年博士研究生招生简章（第一批次）",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9558,7 +9516,7 @@
       "schoolId": "whu",
       "url": "https://wdyz.whu.edu.cn/info/1008/8163.htm",
       "title": "武汉大学2027年普通招考招收攻读博士学位研究生报名公告-武汉大学研究生招生信息网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "网上报名时间2026年10月27日上午9：00起至11月25日17：00止"
@@ -9570,7 +9528,7 @@
       "schoolId": "swu",
       "url": "https://yz.swu.edu.cn/info/1009/3606.htm",
       "title": "西南大学2027年各二级招生单位“申请-考核制”博士研究生招生工作实施细则-西南大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9580,7 +9538,7 @@
       "schoolId": "swu",
       "url": "https://jyxb.swu.edu.cn/info/1136/9779.htm",
       "title": "教育学部2027年博士研究生“申请-考核制”招生工作实施细则（专业学位）-西南大学教育学部",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9590,7 +9548,7 @@
       "schoolId": "ynnu",
       "url": "https://grs.ynnu.edu.cn/info/1036/1554.htm",
       "title": "云南师范大学2027年博士研究生招生章程 （第一批次）-云南师范大学研究生处（研究生院）",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年12月1日12:00－2026年12月10日12:00"
@@ -9602,7 +9560,7 @@
       "schoolId": "xjtu",
       "url": "https://yz.xjtu.edu.cn/info/1084/4443.htm",
       "title": "西安交通大学关于2026-2027学年第一学期博士资格考核选拔工作的通知-西安交通大学研究生招生信息网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年11月10日-11月17日，具体时间详见学院通知"
@@ -9614,7 +9572,7 @@
       "schoolId": "xjtu",
       "url": "https://yz.xjtu.edu.cn/info/1086/4398.htm",
       "title": "西安交通大学2027年“工程硕博士培养改革专项试点” 研究生（全日制）招生简章-西安交通大学研究生招生信息网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间为9月1日-9月7日，申请人应在规定时间登录“西安交通大学研究生报考服务系统”（http://yzbm.xjtu.edu.cn）进行报名，按要求填写相关信息并提供真实材料"
@@ -9626,7 +9584,7 @@
       "schoolId": "xjtu",
       "url": "https://yz.xjtu.edu.cn/info/1086/4403.htm",
       "title": "西安交通大学与苏州国家实验室2027年联合培养博士生专项计划招生简章（直博项目）-西安交通大学研究生招生信息网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "internal",
       "dateEvidence": [
         "报名时间为9月1日-9月14日（具体报名安排详见拟报考学院的通知），申请人应在规定时间登录“西安交通大学研究生报考服务系统”（http://yzbm.xjtu.edu.cn），进行推免生报名，按要求填写信息并提供真实材料，备注信息一栏填写“苏州实验室联培专项"
@@ -9638,7 +9596,7 @@
       "schoolId": "cnu",
       "url": "https://grad.cnu.edu.cn/zs1/bszs/cf98c355636e4b67acfe74d03a4da439.htm",
       "title": "首都师范大学2027年接收校内外优秀应届本科生免试攻读博士研究生工作办法 -研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9648,7 +9606,7 @@
       "schoolId": "ecnu",
       "url": "https://yjszs.ecnu.edu.cn/18/e8/c43265a792808/page.htm",
       "title": "华东师范大学2027年少数民族高层次骨干人才计划博士研究生招生公告",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间为2026年11月13日9:00-2026年12月11日16:00"
@@ -9660,7 +9618,7 @@
       "schoolId": "thu",
       "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/410f1b12-e047-4f72-832f-3e39596f545a",
       "title": "综合信息平台",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9670,7 +9628,7 @@
       "schoolId": "thu",
       "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/fc9bae87-8ba4-4da5-9777-53c08004b569",
       "title": "综合信息平台",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9680,7 +9638,7 @@
       "schoolId": "thu",
       "url": "https://yz.tsinghua.edu.cn/info/1010/3302.htm",
       "title": "清华大学2027年非全日制博士生项目招生专业目录（不断更新）-清华研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9690,7 +9648,7 @@
       "schoolId": "thu",
       "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/a81f81ab-4e82-4848-96fb-cb6e515952d0",
       "title": "综合信息平台",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9700,7 +9658,7 @@
       "schoolId": "thu",
       "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/fecc4b95-3c13-49c0-992e-31855476b7f2?yxsdm=060",
       "title": "综合信息平台",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9720,7 +9678,7 @@
       "schoolId": "shnu",
       "url": "https://yjsc.shnu.edu.cn/2b/3b/c17205a863035/page.htm",
       "title": "【博士招生】上海师范大学2027年各学院博士研究生招生工作办法/实施细则、专业目录",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9730,7 +9688,7 @@
       "schoolId": "shnu",
       "url": "https://yjsc.shnu.edu.cn/2a/3c/c17205a862780/page.htm",
       "title": "【博士招生】上海师范大学2027年博士研究生招生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9740,7 +9698,7 @@
       "schoolId": "whu",
       "url": "https://wdyz.whu.edu.cn/info/1008/8153.htm",
       "title": "武汉大学2027年招收攻读博士学位研究生章程-武汉大学研究生招生信息网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9750,7 +9708,7 @@
       "schoolId": "sysu",
       "url": "https://graduate.sysu.edu.cn/zsw/article/552",
       "title": "2027年广州国家实验室-中山大学联合培养博士研究生专项计划招生简章 | 中山大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年11月23日至2026年12月20日24:00,登录中山大学报名系统按相关要求完成网上报名及缴费手续"
@@ -9762,7 +9720,7 @@
       "schoolId": "cqnu",
       "url": "https://graduate.cqnu.edu.cn/info/10637/103837.htm",
       "title": "重庆师范大学2027年博士研究生招生章程-重庆师范大学研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9772,7 +9730,7 @@
       "schoolId": "swjtu",
       "url": "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsDetail&viewType=web&newsId=D426CA49619157FE",
       "title": "西南交通大学研究生招生网-新闻阅读-西南交通大学2027年“硕博连读”博士研究生招生选拔通知",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "internal",
       "dateEvidence": [
         "网报时间：2026年10月20日0点—10月27日24点考生应在规定时间登录“中国研究生招生信息网”（网址：http://yz.chsi.com.cn，以下简称“研招网”）浏览报考须知，按要求报名并缴费"
@@ -9784,7 +9742,7 @@
       "schoolId": "swjtu",
       "url": "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsDetail&viewType=web&newsId=C86D9AE7D22C84A9",
       "title": "西南交通大学2027年博士研究生招生章程暨专业目录",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "网报时间：2026年10月下旬（具体以后续发布的硕博连读通知为准）普通招考网报时间：2027年1月1日0点—2027年2月1日24点考生应在规定时间登录“中国研究生招生信息网”（网址：http://yz.chsi.com.cn，以下简称“研招网”）浏览报考须知"
@@ -9796,7 +9754,7 @@
       "schoolId": "scnu",
       "url": "https://statics.scnu.edu.cn/pics/yz/2026/1106/1793930808603901.pdf",
       "title": "2027年博士研究生招生简章 - 博士简章 - 华南师范大学研究生招生信息网 · 2027年博士研究生招生简章.pdf",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间（以北京时间为准）2026年12月1日9:00至2026年12月20日17:00"
@@ -9808,7 +9766,7 @@
       "schoolId": "xmu",
       "url": "https://ihe.xmu.edu.cn/gongzuojinglizhengminggeshi.docx",
       "title": "厦门大学教育研究院2027年教育专业学位博士研究生“申请－考核”选拔办法-厦门大学教育研究院 · 工作经历证明格式（供参考）",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9818,7 +9776,7 @@
       "schoolId": "cnu",
       "url": "https://grad.cnu.edu.cn/docs/2026-12/3d24deb9b04e4eb89499284aadf5b60d.pdf",
       "title": "首都师范大学教育学院与未来教师学院2027年教育博士专业学位研究生“申请-考核”制实施细则 -研究生院 · 附件2：2027年报考攻读博士学位研究生专家推荐书.pdf",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9828,7 +9786,7 @@
       "schoolId": "ecnu",
       "url": "https://math.ecnu.edu.cn/gg/20261112_2027bsyjszsgzff.pdf",
       "title": "华东师范大学2027年博士研究生招生工作办法 · 数学科学学院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间为2026年11月13日9:00至12月11日16:00"
@@ -9840,7 +9798,7 @@
       "schoolId": "seu",
       "url": "http://yzb.seu.edu.cn/2026/1209/c6689a593866/page.htm",
       "title": "附件：东南大学2027年招收全日制博士研究生综合考核名单公示（陆续发布中）",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "other",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9850,7 +9808,7 @@
       "schoolId": "zjnu",
       "url": "https://yzw.zjnu.edu.cn/_upload/article/files/f8/37/afa2125948c088016e3f0ca9aa10/c1195188-5b34-4b1c-a6ac-e04937c61eab.pdf",
       "title": "浙江师范大学2027年专业学位博士研究生招生章程 · 博士网上报名系统填写说明.pdf",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9860,7 +9818,7 @@
       "schoolId": "zjnu",
       "url": "https://yzw.zjnu.edu.cn/_upload/article/files/05/f9/f1e2d08f4a7290541821724a6e4d/3fc11daf-0384-4dfc-a2c3-803c63964bf0.pdf",
       "title": "浙江师范大学2027年学术学位博士研究生招生章程 · 博士网上报名系统填写说明.pdf",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9900,7 +9858,7 @@
       "schoolId": "swjtu",
       "url": "http://yz.swjtu.edu.cn//download/ueditor/jsp/upload/file/20261020/1792484174106055781.pdf",
       "title": "西南交通大学研究生招生网-新闻阅读-西南交通大学2027年“硕博连读”博士研究生招生选拔通知 · 附件1 硕博连读考生报名系统填报指南.pdf",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "internal",
       "dateEvidence": [
         "网上报名时间为：2026年10月20日0点—10月27日24点考生须在截止时间前完成网上报名所有信息填报，并缴费成功"
@@ -9912,7 +9870,7 @@
       "schoolId": "zjnu",
       "url": "https://yzw.zjnu.edu.cn/2026/1207/c4968a595568/page.htm",
       "title": "2027年各学院博士研究生招生实施细则汇总",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9922,7 +9880,7 @@
       "schoolId": "bit",
       "url": "https://grd.bit.edu.cn/zsgz/bsyjs/gzzd/0fcc54e451ad48a2a3a4861df833e1b4.htm",
       "title": "北京理工大学2027年博士研究生招生简章-招生简章-北京理工大学研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9932,7 +9890,7 @@
       "schoolId": "suda",
       "url": "https://yjs.suda.edu.cn/22/13/c8365a729619/page.htm",
       "title": "苏州大学2027年全日制博士研究生招生章程",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9942,7 +9900,7 @@
       "schoolId": "suda",
       "url": "https://yjs.suda.edu.cn/22/13/c8385a729619/page.htm",
       "title": "苏州大学2027年全日制博士研究生招生章程",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9952,7 +9910,7 @@
       "schoolId": "xmu",
       "url": "https://ihe.xmu.edu.cn/info/1311/44732.htm",
       "title": "厦门大学教育研究院2027年教育专业学位博士研究生（Ed.D.）招生考核方案-厦门大学教育研究院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9962,7 +9920,7 @@
       "schoolId": "xmu",
       "url": "https://ihe.xmu.edu.cn/info/1311/44722.htm",
       "title": "厦门大学教育研究院2027年教育学博士研究生（Ph.D.）招生考核方案-厦门大学教育研究院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9972,7 +9930,7 @@
       "schoolId": "bfsu",
       "url": "https://graduate.bfsu.edu.cn/info/1074/4786.htm",
       "title": "北京外国语大学2027年博士生入学考试准考名单-研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9982,7 +9940,7 @@
       "schoolId": "bfsu",
       "url": "https://graduate.bfsu.edu.cn/info/1047/4776.htm",
       "title": "北京外国语大学2027年博士生入学考试准考名单-研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -9992,7 +9950,7 @@
       "schoolId": "xmu",
       "url": "https://ihe.xmu.edu.cn/2027nianjiaoyuboshiyanjiushengruweikaohemingdan.pdf",
       "title": "厦门大学教育研究院2027年教育专业学位博士研究生（Ed.D.）招生考核方案-厦门大学教育研究院 · 附件： 2027年教育博士专业学位研究生入围考核名单",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [],
       "educationRelated": true,
@@ -10002,7 +9960,7 @@
       "schoolId": "xmu",
       "url": "https://ihe.xmu.edu.cn/2027nianjiaoyuxueboshiyanjiushengruweikaohemingdan.pdf",
       "title": "厦门大学教育研究院2027年教育学博士研究生（Ph.D.）招生考核方案-厦门大学教育研究院 · 附件：2027年教育学博士研究生入围考核名单",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [],
       "educationRelated": true,
@@ -10023,8 +9981,8 @@
     {
       "schoolId": "suda",
       "url": "https://yjs.suda.edu.cn/23/9a/c8385a730010/page.htm",
-      "title": "各基层研究生培养单位2027年全日制博士研究生招生硕博连读/“申请-考核”制实施细则（持续更新）",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "title": "各基层研究生培养单位2027年全日制博士研究生招生硕博连读/“申请-考核”制实施细则",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -10034,7 +9992,7 @@
       "schoolId": "gzhu",
       "url": "https://yjsy.gzhu.edu.cn/guangzhoudaxue2027nianboshiyanjiushengzhaoshengzhuanyemulu.pdf",
       "title": "广州大学2027年博士研究生招生简章-广州大学研究生院 · 《广州大学2027年博士研究生招生专业目录》",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -10064,7 +10022,7 @@
       "schoolId": "hebtu",
       "url": "https://yjsy.hebtu.edu.cn/a/2026/12/14/72E2A7063D4F46A5A8A9A22A741A08A1.html",
       "title": "河北师范大学关于2027年博士研究生招生网上报名的通知",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年12月15日-2027年1月5日"
@@ -10076,7 +10034,7 @@
       "schoolId": "suda",
       "url": "https://yjs.suda.edu.cn/23/d8/c8385a730072/page.htm",
       "title": "苏州国家实验室与苏州大学2027年联合培养博士生专项计划招生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年12月25日10:00—2027年1月11日17:00报名方式：申请人登录苏州大学研究生报考服务系统（网址：http://gsas.yjs.suda.edu.cn，注册时招生批次请选择“苏州国家实验室联培专项”），如实填写和提交报名信息"
@@ -10098,7 +10056,7 @@
       "schoolId": "gzhu",
       "url": "https://yjsy.gzhu.edu.cn/info/1006/114731.htm",
       "title": "广州大学2027年博士研究生招生简章-广州大学研究生院",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年12月28日至2027年2月28日"
@@ -10110,7 +10068,7 @@
       "schoolId": "suda",
       "url": "https://yjs.suda.edu.cn/23/d8/c8365a730072/page.htm",
       "title": "苏州国家实验室与苏州大学2027年联合培养博士生专项计划招生简章",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "报名时间：2026年12月25日10:00—2027年1月11日17:00报名方式：申请人登录苏州大学研究生报考服务系统（网址：http://gsas.yjs.suda.edu.cn，注册时招生批次请选择“苏州国家实验室联培专项”），如实填写和提交报名信息"
@@ -10122,7 +10080,7 @@
       "schoolId": "thu",
       "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/6ee6fea5-935d-4ebc-a140-3cca57ffd487?yxsdm=070",
       "title": "综合信息平台",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -10132,7 +10090,7 @@
       "schoolId": "thu",
       "url": "https://yzbm.tsinghua.edu.cn/publish/s04/s0403/detail/d94dee44-4e7b-426e-90d9-cd56f726ea78/2",
       "title": "招生目录",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "other",
       "dateEvidence": [],
       "educationRelated": true,
@@ -10142,7 +10100,7 @@
       "schoolId": "swjtu",
       "url": "https://yz.swjtu.edu.cn/vatuu/WebAction?setAction=newsDetail&viewType=web&newsId=E0E2B6DAEC8AC3F3",
       "title": "西南交通大学研究生招生网-新闻阅读-温馨提醒：西南交通大学2027年博士研究生招生网上报名即将启动",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [
         "网报时间：2027年1月1日0点—2027年2月1日24点填报指南：请参考附件《博士研究生报名系统填报指南》考生应在规定时间登录“中国研究生招生信息网”（http://yz.chsi.com.cn）浏览报考须知，并按教育部、省级教育招生考试管理机构、报考招生单"
@@ -10154,7 +10112,7 @@
       "schoolId": "szu",
       "url": "https://fe.szu.edu.cn/info/1017/5696.htm",
       "title": "深圳大学2027年教育学博士研究生招生工作细则-深圳大学-教育学部",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [
         "网上报名时间：系统报名截止时间为2027年1月10日17：00"
@@ -10166,7 +10124,7 @@
       "schoolId": "szu",
       "url": "https://fe.szu.edu.cn/info/1017/5676.htm",
       "title": "深圳大学2027年教育博士研究生招生工作实施细则-深圳大学-教育学部",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [
         "网上报名时间：系统报名截止时间为2027年1月10日17：00"
@@ -10178,7 +10136,7 @@
       "schoolId": "szu",
       "url": "https://fe.szu.edu.cn/info/1013/5686.htm",
       "title": "深圳大学2027年教育学博士研究生招生工作细则-深圳大学-教育学部",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "education",
       "dateEvidence": [
         "网上报名时间：系统报名截止时间为2027年1月10日17：00"
@@ -10190,7 +10148,7 @@
       "schoolId": "szu",
       "url": "https://fe.szu.edu.cn/info/1013/5666.htm",
       "title": "深圳大学2027年教育博士研究生招生工作实施细则-深圳大学-教育学部",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "professional",
       "dateEvidence": [
         "网上报名时间：系统报名截止时间为2027年1月10日17：00"
@@ -10202,7 +10160,7 @@
       "schoolId": "swu",
       "url": "https://yz.swu.edu.cn/info/1009/3616.htm",
       "title": "西南大学2027年各二级招生单位博士研究生招生参加综合考核考生名单的公示-西南大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -10212,7 +10170,7 @@
       "schoolId": "swu",
       "url": "https://yz.swu.edu.cn/info/1009/3615.htm",
       "title": "西南大学2027年各二级招生单位博士研究生综合考核实施细则-西南大学研究生招生网",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
@@ -10222,7 +10180,7 @@
       "schoolId": "hunnu",
       "url": "https://yjsy.hunnu.edu.cn/__local/E/5C/F0/397BB85CB377FEC8FB92F0B9639_DEAB48B8_1B7763.pdf",
       "title": "关于我校2026-2027学年度第一学期博士研究生、硕士研究生公共课考试安排的通知-研究生院 · PDF 文件",
-      "checkedAt": "2026-12-25T22:53:35Z",
+      "checkedAt": "2026-12-26T05:51:29Z",
       "type": "school",
       "dateEvidence": [],
       "educationRelated": true,
